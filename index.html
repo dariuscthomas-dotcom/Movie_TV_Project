@@ -218,8 +218,6 @@
     .tag.status-towatch { background: #78350f; color: #fde68a; }
     .tag.status-favorite { background: #4c1d95; color: #ddd6fe; }
     .tag.status-trash { background: #7f1d1d; color: #fecaca; }
-    .tag.podcast-yes { background: #0f766e; color: #99f6e4; }
-    .tag.podcast-done { background: #334155; color: #94a3b8; }
 
     .empty {
       grid-column: 1 / -1;
@@ -267,7 +265,6 @@
     <button class="pill" data-preset="tv">TV Shows (<span id="c-tv">0</span>)</button>
     <button class="pill" data-preset="towatch">To Watch (<span id="c-towatch">0</span>)</button>
     <button class="pill" data-preset="favorites">Favorites</button>
-    <button class="pill" data-preset="podcast">Podcast Candidates (<span id="c-podcast">0</span>)</button>
   </div>
 
   <div id="spotlight">
@@ -299,7 +296,6 @@
         document.getElementById("c-movies").textContent = data.stats.movies;
         document.getElementById("c-tv").textContent = data.stats.tv_shows;
         document.getElementById("c-towatch").textContent = data.stats.to_watch;
-        document.getElementById("c-podcast").textContent = data.stats.podcast_candidates;
 
         populateDropdowns();
         render();
@@ -347,7 +343,6 @@
         if (activePreset === "tv" && item.type !== "TV Show") return false;
         if (activePreset === "towatch" && item.status !== "To Watch") return false;
         if (activePreset === "favorites" && item.status !== "Favorite") return false;
-        if (activePreset === "podcast" && item.podcast_candidate !== "Yes") return false;
 
         if (genre && (!item.genres || !item.genres.includes(genre))) return false;
         if (decade && item.decade !== decade) return false;
@@ -396,12 +391,6 @@
       if (item.status === "To Watch") tags.push(`<span class="tag status-towatch">To Watch</span>`);
       else if (item.status === "Favorite") tags.push(`<span class="tag status-favorite">Favorite</span>`);
       else if (item.status === "Trash") tags.push(`<span class="tag status-trash">Trash</span>`);
-
-      if (item.podcast_candidate === "Yes") {
-        tags.push(`<span class="tag podcast-yes">Podcast Candidate</span>`);
-      } else if (item.podcast_candidate === "Already Done") {
-        tags.push(`<span class="tag podcast-done">Reviewed on Pod</span>`);
-      }
 
       if (item.genres) {
         item.genres.forEach(g => tags.push(`<span class="tag">${g}</span>`));
