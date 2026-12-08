@@ -1,0 +1,6812 @@
+{
+  "updated_at": "2026-12-08 09:08 AM",
+  "stats": {
+    "total": 467,
+    "movies": 424,
+    "tv_shows": 43,
+    "to_watch": 181,
+    "podcast_candidates": 44
+  },
+  "items": [
+    {
+      "type": "Movie",
+      "title": "10 Cloverfield Lane",
+      "runtime": 104,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "director": "Dan Trachtenberg",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "100 Nights of Hero",
+      "runtime": 92,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Animation",
+        "Fantasy"
+      ],
+      "director": "Julia Jackman",
+      "year": 2020,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "12 Angry Men",
+      "runtime": 96,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Drama",
+        "Courtroom"
+      ],
+      "director": "Sidney Lumet",
+      "year": 1957,
+      "decade": "1950s"
+    },
+    {
+      "type": "Movie",
+      "title": "12 Years A Slave",
+      "runtime": 134,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Historical"
+      ],
+      "director": "Steve McQueen",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "1917",
+      "runtime": 119,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "director": "Sam Mendes",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "1992 (2024)",
+      "runtime": 97,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Ariel Vromen",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "2 Guns",
+      "runtime": 109,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "director": "Baltasar Korm\u00e1kur",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "2002 Friday After Next",
+      "runtime": 84,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Marcus Raboy",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "2012",
+      "runtime": 151,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3.5,
+      "genres": [
+        "Disaster",
+        "Sci-Fi"
+      ],
+      "director": "Roland Emmerich",
+      "year": 2009,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "21 Bridges",
+      "runtime": 99,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 2.5,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "director": "Brian Kirk",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "24",
+      "seasons": 8,
+      "episodes": 197,
+      "est_hours": 147.8,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "28 Days Later",
+      "runtime": 113,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Zombie"
+      ],
+      "director": "Danny Boyle",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "28 Weeks Later",
+      "runtime": 100,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Zombie"
+      ],
+      "director": "Juan Carlos Fresnadillo",
+      "year": 2007,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "300",
+      "runtime": 117,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Action",
+        "War"
+      ],
+      "director": "Zack Snyder",
+      "year": 2006,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "500 Days of Summer",
+      "runtime": 95,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Romantic Comedy",
+        "Drama"
+      ],
+      "director": "Marc Webb",
+      "year": 2009,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "About Last Night",
+      "runtime": 100,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3.5,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Steve Pink",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "About Time",
+      "runtime": 123,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Romantic Comedy",
+        "Sci-Fi"
+      ],
+      "director": "Richard Curtis",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Accountant, The",
+      "runtime": 128,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "director": "Gavin O'Connor",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "All the President's Men",
+      "runtime": 138,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Political"
+      ],
+      "director": "Alan J. Pakula",
+      "year": 1976,
+      "decade": "1970s"
+    },
+    {
+      "type": "Movie",
+      "title": "Allied",
+      "runtime": 125,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "War",
+        "Romance",
+        "Thriller"
+      ],
+      "director": "Robert Zemeckis",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Amateur, The",
+      "runtime": 123,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "James Hawes",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Amber Alert",
+      "runtime": 90,
+      "status": "Trash",
+      "podcast_candidate": "No",
+      "rating": 1,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Kerry Bellessa",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "American Beauty",
+      "runtime": 122,
+      "status": "Trash",
+      "podcast_candidate": "Already Done",
+      "rating": 1,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Sam Mendes",
+      "year": 1999,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "American History X",
+      "runtime": 119,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "director": "Tony Kaye",
+      "year": 1998,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "American Hustle",
+      "runtime": 133,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2.5,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "David O. Russell",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "American Psycho",
+      "runtime": 102,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3.5,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Mary Harron",
+      "year": 2000,
+      "decade": "2000s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Americans, The",
+      "seasons": 6,
+      "episodes": 75,
+      "est_hours": 56.3,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Anatomy of a Fall",
+      "runtime": 151,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Courtroom"
+      ],
+      "director": "Justine Triet",
+      "year": 2023,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Anchorman 2004",
+      "runtime": 109,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Adam McKay",
+      "year": 2004,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Annie Hall 1977",
+      "runtime": 93,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Woody Allen",
+      "year": 1977,
+      "decade": "1970s"
+    },
+    {
+      "type": "Movie",
+      "title": "Anora",
+      "runtime": 139,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": "Sean Baker",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Arachnophobia",
+      "runtime": 110,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "director": "Frank Marshall",
+      "year": 1990,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Argo",
+      "runtime": 120,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Historical"
+      ],
+      "director": "Ben Affleck",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Arrival",
+      "runtime": 116,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "director": "Denis Villeneuve",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Assessment, The",
+      "runtime": 114,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Fleur Fortun\u00e9",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Aviator, The",
+      "runtime": 170,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Biopic"
+      ],
+      "director": "Martin Scorsese",
+      "year": 2004,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Baby Boy",
+      "runtime": 130,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "director": "John Singleton",
+      "year": 2001,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Baby Driver",
+      "runtime": 113,
+      "status": "Trash",
+      "podcast_candidate": "No",
+      "rating": 1,
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "director": "Edgar Wright",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Backrooms",
+      "runtime": 110,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 1,
+      "genres": [
+        "Sci-Fi",
+        "Horror"
+      ],
+      "director": "Kane Parsons",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Bad Boys for Life",
+      "runtime": 124,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2.5,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "director": "Adil El Arbi & Bilall Fallah",
+      "year": 2020,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Bad Boys Ride or Die",
+      "runtime": 116,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2.5,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "director": "Adil El Arbi & Bilall Fallah",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Baps",
+      "runtime": 92,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 3.5,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Robert Townsend",
+      "year": 1997,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Batman Begins",
+      "runtime": 140,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2005,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Before Midnight",
+      "runtime": 109,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Richard Linklater",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Before Sunrise",
+      "runtime": 101,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Richard Linklater",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Before Sunset",
+      "runtime": 80,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Richard Linklater",
+      "year": 2004,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Belly",
+      "runtime": 96,
+      "status": "Trash",
+      "podcast_candidate": "No",
+      "rating": 1,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Hype Williams",
+      "year": 1998,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Best Man Holiday, The",
+      "runtime": 123,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Malcolm D. Lee",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Best Man, The",
+      "runtime": 121,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3.5,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "director": "Malcolm D. Lee",
+      "year": 1999,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Best of Me",
+      "runtime": 118,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Michael Hoffman",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Big Bang Theory",
+      "seasons": 12,
+      "episodes": 279,
+      "est_hours": 209.3,
+      "status": "Completed",
+      "rating": 4,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Black Bag",
+      "runtime": 94,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Steven Soderbergh",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Blackening, The",
+      "runtime": 97,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "director": "Tim Story",
+      "year": 2022,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Blankman",
+      "runtime": 96,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Superhero"
+      ],
+      "director": "Mike Binder",
+      "year": 1994,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Blue Heron",
+      "runtime": 91,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Sophy Romvari",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Blue Valentine",
+      "runtime": 112,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Derek Cianfrance",
+      "year": 2010,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Bobby Brown Story Part 1",
+      "runtime": 100,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Biopic"
+      ],
+      "director": "Angela Bassett",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Bobby Brown Story Part 2",
+      "runtime": 101,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Biopic"
+      ],
+      "director": "Angela Bassett",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Bohemian Rhapsody",
+      "runtime": 135,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2.5,
+      "genres": [
+        "Drama",
+        "Biopic",
+        "Musical"
+      ],
+      "director": "Bryan Singer",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Bone Lake",
+      "runtime": 94,
+      "status": "Trash",
+      "podcast_candidate": "No",
+      "rating": 1,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "David Worth",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Boomerang",
+      "runtime": 117,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Reginald Hudlin",
+      "year": 1992,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Boyhood",
+      "runtime": 166,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Richard Linklater",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Boyz N The Hood",
+      "runtime": 112,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "John Singleton",
+      "year": 1991,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Boyz N The Hood",
+      "runtime": 112,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "John Singleton",
+      "year": 1991,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Breadwinner, The",
+      "runtime": 94,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "director": "Nora Twomey",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Breaking Bad",
+      "seasons": 5,
+      "episodes": 62,
+      "est_hours": 46.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Bridges of Madison County",
+      "runtime": 135,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": "Clint Eastwood",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Brown Sugar",
+      "runtime": 109,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3.5,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Rick Famuyiwa",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Brutalist, The",
+      "runtime": 215,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Brady Corbet",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Bugonia",
+      "runtime": 120,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "director": "Yorgo Lanthimos",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Butler, The",
+      "runtime": 132,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Historical"
+      ],
+      "director": "Lee Daniels",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "By Any Means",
+      "runtime": 107,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "director": "Elegance Bratton",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Call Me By Your Name",
+      "runtime": 132,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Luca Guadagnino",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Call, The",
+      "runtime": 94,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Brad Anderson",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Carol",
+      "runtime": 118,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Todd Haynes",
+      "year": 2015,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Casablanca",
+      "runtime": 103,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romance",
+        "Drama",
+        "War"
+      ],
+      "director": "Michael Curtiz",
+      "year": 1942,
+      "decade": "1940s"
+    },
+    {
+      "type": "Movie",
+      "title": "Casino",
+      "runtime": 171,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Martin Scorsese",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Cast Away",
+      "runtime": 144,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Adventure"
+      ],
+      "director": "Robert Zemeckis",
+      "year": 2000,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Challengers",
+      "runtime": 131,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Sports",
+        "Romance"
+      ],
+      "director": "Luca Guadagnino",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Chappelle Show",
+      "seasons": 2,
+      "episodes": 26,
+      "est_hours": 19.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Children of Men",
+      "runtime": 109,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 2.5,
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Dystopian"
+      ],
+      "director": "Alfonso Cuar\u00f3n",
+      "year": 2006,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Christy",
+      "runtime": 135,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Seth Savoy",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Citizen Kane",
+      "runtime": 119,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Orson Welles",
+      "year": 1941,
+      "decade": "1940s"
+    },
+    {
+      "type": "Movie",
+      "title": "City of God",
+      "runtime": 130,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Fernando Meirelles",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Civil War",
+      "runtime": 109,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "War",
+        "Drama"
+      ],
+      "director": "Alex Garland",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Cold Storage",
+      "runtime": 92,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "David Leitch",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Collateral",
+      "runtime": 120,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "director": "Michael Mann",
+      "year": 2004,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Collateral Beauty",
+      "runtime": 97,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "David Frankel",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Coming To America",
+      "runtime": 117,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "director": "John Landis",
+      "year": 1988,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "Coneheads",
+      "runtime": 88,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "director": "Steve Barron",
+      "year": 1993,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Conjuring, The",
+      "runtime": 112,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Horror"
+      ],
+      "director": "James Wan",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Cosby Show, The",
+      "seasons": 8,
+      "episodes": 201,
+      "est_hours": 150.8,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Couples Weekend",
+      "runtime": 94,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Nora Kirkpatrick",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Crazy Stupid Love",
+      "runtime": 118,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Glenn Ficarra & John Requa",
+      "year": 2011,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Creed",
+      "runtime": 133,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "director": "Ryan Coogler",
+      "year": 2015,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Creed II",
+      "runtime": 130,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "director": "Steven Caple Jr.",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Crooklyn",
+      "runtime": 114,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4.5,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "director": "Spike Lee",
+      "year": 1994,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "CSI: NY",
+      "seasons": 5,
+      "episodes": 111,
+      "est_hours": 83.3,
+      "status": "Completed",
+      "rating": 4,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Curious Case Of Benjamin Button, The",
+      "runtime": 166,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3.5,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "director": "David Fincher",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dallas Buyers Club",
+      "runtime": 117,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Biopic"
+      ],
+      "director": "Jean-Marc Vall\u00e9e",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dark Knight Rises, The",
+      "runtime": 164,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 3.5,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dark Knight, The",
+      "runtime": 152,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dazed and Confused",
+      "runtime": 102,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Richard Linklater",
+      "year": 1993,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dead Man Down",
+      "runtime": 118,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "director": "Niels Arden Oplev",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dead Presidents",
+      "runtime": 119,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "The Hughes Brothers",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Death Proof",
+      "runtime": 114,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Horror"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 2007,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Departed, The",
+      "runtime": 151,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Martin Scorsese",
+      "year": 2006,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Devil In A Blue Dress",
+      "runtime": 102,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "director": "Carl Franklin",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Devil Wears Prada 2, The",
+      "runtime": 119,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "David Frankel",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Devil Wears Prada, The",
+      "runtime": 109,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "David Frankel",
+      "year": 2006,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Die My Love",
+      "runtime": 119,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2.5,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Lynne Ramsay",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Different Man, A",
+      "runtime": 112,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Aaron Schimberg",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Disclosure Day",
+      "runtime": 145,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "director": "Steven Spielberg",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Django Unchained",
+      "runtime": 165,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Western",
+        "Action"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Do the Right Thing",
+      "runtime": 120,
+      "status": "To Watch",
+      "podcast_candidate": "Already Done",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Spike Lee",
+      "year": 1989,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dog Stars",
+      "runtime": 118,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Action"
+      ],
+      "director": "Ridley Scott",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Don't Breathe",
+      "runtime": 88,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Fede \u00c1lvarez",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Don't Breathe 2",
+      "runtime": 98,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Rodo Sayagues",
+      "year": 2021,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Drama, The",
+      "runtime": 105,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Romantic Comedy",
+        "Drama"
+      ],
+      "director": "Kristoffer Borgli",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dreamgirls",
+      "runtime": 130,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Musical"
+      ],
+      "director": "Bill Condon",
+      "year": 2006,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dressed To Kill",
+      "runtime": 104,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Horror"
+      ],
+      "director": "Brian De Palma",
+      "year": 1980,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "Drop",
+      "runtime": 96,
+      "status": "Trash",
+      "podcast_candidate": "No",
+      "rating": 1,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Christopher Smith",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Dunkirk",
+      "runtime": 107,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "War",
+        "Drama",
+        "Action"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "End of Oak Street, The",
+      "runtime": 99,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "director": "David Robert Mitchell",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Enemy of the State",
+      "runtime": 132,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3.5,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "director": "Tony Scott",
+      "year": 1998,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Entourage",
+      "seasons": 8,
+      "episodes": 96,
+      "est_hours": 72,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "runtime": 108,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Sci-Fi",
+        "Romance",
+        "Drama"
+      ],
+      "director": "Michel Gondry",
+      "year": 2004,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Eternity",
+      "runtime": 114,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Anna Boden & Ryan Fleck",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "F1",
+      "runtime": 149,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Action",
+        "Sports"
+      ],
+      "director": "Joseph Kosinski",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Family Affair, A",
+      "runtime": 114,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Richard LaGravenese",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Family Matters",
+      "seasons": 9,
+      "episodes": 215,
+      "est_hours": 161.25,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Fatale",
+      "runtime": 103,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Deon Taylor",
+      "year": 2020,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Fences",
+      "runtime": 139,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Denzel Washington",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Fight Club",
+      "runtime": 139,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "director": "David Fincher",
+      "year": 1999,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Final Destination 1",
+      "runtime": 98,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "James Wong",
+      "year": 2000,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Final Destination 2",
+      "runtime": 90,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "David R. Ellis",
+      "year": 2003,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Final Destination 3",
+      "runtime": 93,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "James Wong",
+      "year": 2006,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Final Destination 4",
+      "runtime": 82,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "David R. Ellis",
+      "year": 2009,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "First Purge, The",
+      "runtime": 97,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror",
+        "Action"
+      ],
+      "director": "Gerard McMurray",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Five Heartbeats, The",
+      "runtime": 122,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "director": "Robert Townsend",
+      "year": 1991,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Flight",
+      "runtime": 139,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Robert Zemeckis",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Flight Risk",
+      "runtime": 91,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Mel Gibson",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Force of Nature The Dry 2",
+      "runtime": 112,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Robert Connolly",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Forgetting Sarah Marshall",
+      "runtime": 110,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Nicholas Stoller",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Forrest Gump",
+      "runtime": 136,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": "Robert Zemeckis",
+      "year": 1994,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Frankenstein",
+      "runtime": 152,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "director": "Guillermo del Toro",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Fresh Prince of Bel-Air, The",
+      "seasons": 6,
+      "episodes": 148,
+      "est_hours": 111,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Friday",
+      "runtime": 88,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "F. Gary Gray",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Friend, The",
+      "runtime": 120,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Scott McGehee & David Siegel",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Fruitvale Station",
+      "runtime": 85,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Biopic"
+      ],
+      "director": "Ryan Coogler",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Game Night",
+      "runtime": 100,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "director": "John Francis Daley & Jonathan Goldstein",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Game of Thrones",
+      "seasons": 8,
+      "episodes": 73,
+      "est_hours": 54.8,
+      "status": "Completed",
+      "rating": 4,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Gangs Of New York",
+      "runtime": 160,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Historical"
+      ],
+      "director": "Martin Scorsese",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Get Him To The Greek",
+      "runtime": 114,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Nicholas Stoller",
+      "year": 2010,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Get Out",
+      "runtime": 104,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Jordan Peele",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Ghost 1990",
+      "runtime": 126,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Thriller"
+      ],
+      "director": "Jerry Zucker",
+      "year": 1990,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Girl In the River",
+      "runtime": 40,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "director": "Sharmeen Obaid-Chinoy",
+      "year": 2015,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Girlfriends",
+      "seasons": 8,
+      "episodes": 172,
+      "est_hours": 129,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Girls Trip",
+      "runtime": 122,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Malcolm D. Lee",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Gone Girl",
+      "runtime": 149,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Mystery"
+      ],
+      "director": "David Fincher",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Good Boys",
+      "runtime": 89,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Gene Stupnitsky",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Good Wife, The",
+      "seasons": 7,
+      "episodes": 156,
+      "est_hours": 117,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Good,the,Bad,And,the,Ugly,The",
+      "runtime": 174,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Western"
+      ],
+      "director": "Sergio Leone",
+      "year": 1966,
+      "decade": "1960s"
+    },
+    {
+      "type": "Movie",
+      "title": "GoodFellas",
+      "runtime": 146,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Martin Scorsese",
+      "year": 1990,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Gothika",
+      "runtime": 98,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Mathieu Kassovitz",
+      "year": 2003,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Graduate 1967, The",
+      "runtime": 106,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "director": "Mike Nichols",
+      "year": 1967,
+      "decade": "1960s"
+    },
+    {
+      "type": "Movie",
+      "title": "Great Gatsby, The",
+      "runtime": 142,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": "Baz Luhrmann",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Greenland",
+      "runtime": 120,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Disaster",
+        "Action",
+        "Thriller"
+      ],
+      "director": "Ric Roman Waugh",
+      "year": 2020,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Greenland 2 Migration",
+      "runtime": 98,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Disaster",
+        "Action"
+      ],
+      "director": "Rupert Wyatt",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Hamilton",
+      "runtime": 160,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Musical",
+        "Drama",
+        "Historical"
+      ],
+      "director": "Thomas Kail",
+      "year": 2020,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Hamnet",
+      "runtime": 126,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Dounia Sichov",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Happening, The",
+      "runtime": 90,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 2,
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "director": "M. Night Shyamalan",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Hateful Eight",
+      "runtime": 168,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Western",
+        "Mystery",
+        "Thriller"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 2015,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "He's Just Not That Into You",
+      "runtime": 130,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Ken Kwapis",
+      "year": 2009,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Heart of the Beast",
+      "runtime": 101,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Adventure",
+        "Thriller",
+        "Drama"
+      ],
+      "director": "David Ayer",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Heat",
+      "runtime": 171,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action"
+      ],
+      "director": "Michael Mann",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Her",
+      "runtime": 126,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Sci-Fi",
+        "Romance",
+        "Drama"
+      ],
+      "director": "Spike Jonze",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Here 2024",
+      "runtime": 104,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Robert Zemeckis",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Hidden Figures",
+      "runtime": 127,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Historical",
+        "Biopic"
+      ],
+      "director": "Theodore Melfi",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Higher Learning",
+      "runtime": 128,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Drama"
+      ],
+      "director": "John Singleton",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Hitch",
+      "runtime": 118,
+      "status": "Trash",
+      "podcast_candidate": "No",
+      "rating": 1,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Andy Tennant",
+      "year": 2005,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Home, The",
+      "runtime": 95,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Nicholas McCarthy",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Homeland",
+      "seasons": 7,
+      "episodes": 84,
+      "est_hours": 63,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Homestead",
+      "runtime": 111,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Stephen S. Campanelli",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Horace and Pete",
+      "seasons": 1,
+      "episodes": 10,
+      "est_hours": 7.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "TV Show",
+      "title": "House M.D.",
+      "seasons": 8,
+      "episodes": 177,
+      "est_hours": 132.8,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "House of Dynamite, A",
+      "runtime": 115,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Action"
+      ],
+      "director": "Kathryn Bigelow",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "House Party",
+      "runtime": 104,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Reginald Hudlin",
+      "year": 1990,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "House Party 2",
+      "runtime": 94,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Doug McHenry & George Jackson",
+      "year": 1991,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Housemaid,The",
+      "runtime": 131,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Won Shin-yeon",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Hustlers",
+      "runtime": 110,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3.5,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Lorene Scafaria",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "I Am Legend",
+      "runtime": 100,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Sci-Fi",
+        "Horror",
+        "Action"
+      ],
+      "director": "Francis Lawrence",
+      "year": 2007,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "I Want Your Sex",
+      "runtime": 90,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "director": "Gregg Araki",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "If I Had Legs I'd Kick You",
+      "runtime": 113,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3.5,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Eric Gravel",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "In Living Color",
+      "seasons": 5,
+      "episodes": 126,
+      "est_hours": 94.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Inception",
+      "runtime": 148,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2010,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Inglorious Basterds",
+      "runtime": 153,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "War",
+        "Action",
+        "Drama"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 2009,
+      "decade": "2000s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Insecure",
+      "seasons": 5,
+      "episodes": 44,
+      "est_hours": 33,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Inside Llewyn Davis",
+      "runtime": 105,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "director": "Coen Brothers",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Insomnia",
+      "runtime": 118,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 2,
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Interstellar",
+      "runtime": 169,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Adventure"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Invite, The",
+      "runtime": 107,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 2.5,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Olivia Wilde",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Is God Is",
+      "runtime": 100,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Aleshea Harris",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Its A Wonderful Life {1946}",
+      "runtime": 131,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "director": "Frank Capra",
+      "year": 1946,
+      "decade": "1940s"
+    },
+    {
+      "type": "Movie",
+      "title": "Jackie Brown",
+      "runtime": 154,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 1997,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Jamie Foxx Show",
+      "seasons": 4,
+      "episodes": 78,
+      "est_hours": 58.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "John Mayer - Where The Light Is",
+      "runtime": 153,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Music",
+        "Documentary"
+      ],
+      "director": "Danny Clinch",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "John Wick Chapter 3",
+      "runtime": 131,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "director": "Chad Stahelski",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Juice",
+      "runtime": 95,
+      "status": "Trash",
+      "podcast_candidate": "No",
+      "rating": 1,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Ernest R. Dickerson",
+      "year": 1992,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Juror 2",
+      "runtime": 114,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Clint Eastwood",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Keeper",
+      "runtime": 98,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Guillaume Canet",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Keeper 2025",
+      "runtime": 98,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Guillaume Canet",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Kill Bill Vol 1",
+      "runtime": 111,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Action",
+        "Martial Arts"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 2003,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Kill Bill Vol 2",
+      "runtime": 137,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Action",
+        "Martial Arts"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 2004,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Killers of the Flower Moon",
+      "runtime": 206,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3.5,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Historical"
+      ],
+      "director": "Martin Scorsese",
+      "year": 2023,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Kingdom of the Planet of the Apes",
+      "runtime": 145,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "director": "Wes Ball",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Knives Out",
+      "runtime": 130,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Mystery",
+        "Comedy",
+        "Crime"
+      ],
+      "director": "Rian Johnson",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Knives Out",
+      "runtime": 130,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Mystery",
+        "Comedy",
+        "Crime"
+      ],
+      "director": "Rian Johnson",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Kong Skull Island",
+      "runtime": 118,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "director": "Jordan Vogt-Roberts",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "La La Land",
+      "runtime": 128,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Musical",
+        "Romance",
+        "Drama"
+      ],
+      "director": "Damien Chazelle",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Ladder 49",
+      "runtime": 115,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "director": "Jay Russell",
+      "year": 2004,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Last Breathe",
+      "runtime": 93,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Documentary"
+      ],
+      "director": "Alex Parkinson",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Last of the Mohicans, The",
+      "runtime": 115,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Historical"
+      ],
+      "director": "Michael Mann",
+      "year": 1992,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Last of Us, The",
+      "seasons": 2,
+      "episodes": 17,
+      "est_hours": 12.8,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Law Abiding Citizen",
+      "runtime": 104,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2.5,
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "director": "F. Gary Gray",
+      "year": 2009,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Life",
+      "runtime": 104,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Ted Demme",
+      "year": 1999,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Limitless",
+      "runtime": 106,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "director": "Neil Burger",
+      "year": 2011,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Lincoln",
+      "runtime": 150,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Drama",
+        "Historical",
+        "Biopic"
+      ],
+      "director": "Steven Spielberg",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Lion King, The",
+      "runtime": 88,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "director": "Roger Allers & Rob Minkoff",
+      "year": 1994,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Living Single",
+      "seasons": 5,
+      "episodes": 118,
+      "est_hours": 88.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "London Has Fallen",
+      "runtime": 99,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "director": "Babak Najafi",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Lone Survivor",
+      "runtime": 121,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Action",
+        "War",
+        "Drama"
+      ],
+      "director": "Peter Berg",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Looper",
+      "runtime": 114,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "director": "Rian Johnson",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Lost",
+      "seasons": 12,
+      "episodes": 362,
+      "est_hours": 271.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Lot Like Love, A",
+      "runtime": 103,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Nigel Cole",
+      "year": 2005,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Love and Basketball",
+      "runtime": 125,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Sports"
+      ],
+      "director": "Gina Prince-Bythewood",
+      "year": 2000,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Love Jones",
+      "runtime": 109,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Theodore Witcher",
+      "year": 1997,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Low Down Dirty Shame, A",
+      "runtime": 101,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "director": "Keenen Ivory Wayans",
+      "year": 1994,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Mad Men",
+      "seasons": 7,
+      "episodes": 90,
+      "est_hours": 67.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "TV Show",
+      "title": "Madam Secretary",
+      "seasons": 6,
+      "episodes": 120,
+      "est_hours": 90,
+      "status": "Completed",
+      "rating": 1,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Magazine Dreams",
+      "runtime": 124,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Elijah Bynum",
+      "year": 2023,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Magnolia",
+      "runtime": 182,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Paul Thomas Anderson",
+      "year": 1999,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Martin",
+      "seasons": 5,
+      "episodes": 131,
+      "est_hours": 98.3,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Marty Supreme",
+      "runtime": 150,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Josh Safdie",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Master, The",
+      "runtime": 138,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Paul Thomas Anderson",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Materialists",
+      "runtime": 117,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 2.5,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Celine Song",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Mean Streets",
+      "runtime": 112,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Martin Scorsese",
+      "year": 1973,
+      "decade": "1970s"
+    },
+    {
+      "type": "TV Show",
+      "title": "MeatEater",
+      "seasons": 6,
+      "episodes": 92,
+      "est_hours": 69,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Memento",
+      "runtime": 113,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 2,
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2000,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Menace II Society",
+      "runtime": 97,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "The Hughes Brothers",
+      "year": 1993,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Meteor Man",
+      "runtime": 100,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "director": "Robert Townsend",
+      "year": 1993,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Michael",
+      "runtime": 105,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "director": "Nora Ephron",
+      "year": 1996,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Midsommar",
+      "runtime": 147,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror",
+        "Folk Horror"
+      ],
+      "director": "Ari Aster",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Miss Congeniality",
+      "runtime": 110,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Romance"
+      ],
+      "director": "Donald Petrie",
+      "year": 2000,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Moonlight",
+      "runtime": 111,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Barry Jenkins",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Mortal Kombat",
+      "runtime": 97,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "director": "Paul W.S. Anderson",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Mortal Kombat 2",
+      "runtime": 116,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "director": "Simon McQuoid",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Mortal Kombat Annihilation",
+      "runtime": 87,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "director": "John R. Leonetti",
+      "year": 1997,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Most Violent Year, A",
+      "runtime": 125,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2.5,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "JC Chandor",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Most Wanted Man, A",
+      "runtime": 122,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "director": "Anton Corbijn",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Mr. & Mrs. Smith",
+      "runtime": 95,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "director": "Doug Liman",
+      "year": 2005,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Mrs. Doubtfire",
+      "runtime": 125,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "director": "Chris Columbus",
+      "year": 1993,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Mulholland Drive",
+      "runtime": 147,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "director": "David Lynch",
+      "year": 2001,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Never Let Go",
+      "runtime": 102,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Alexandre Aja",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "New Edition Story Part 1",
+      "runtime": 81,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Biopic",
+        "Music"
+      ],
+      "director": "Chris Robinson",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "New Edition Story Part 2",
+      "runtime": 79,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Biopic",
+        "Music"
+      ],
+      "director": "Chris Robinson",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "New Edition Story Part 3",
+      "runtime": 72,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Biopic",
+        "Music"
+      ],
+      "director": "Chris Robinson",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "New Girl",
+      "seasons": 7,
+      "episodes": 146,
+      "est_hours": 109.5,
+      "status": "Completed",
+      "rating": 4,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Next Friday",
+      "runtime": 98,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Steve Carr",
+      "year": 2000,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Nick & Norah's Inifitite Playlist",
+      "runtime": 90,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Peter Sollett",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "No Country For Old Men",
+      "runtime": 122,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Western"
+      ],
+      "director": "Coen Brothers",
+      "year": 2007,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "No Strings Attached",
+      "runtime": 108,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Ivan Reitman",
+      "year": 2011,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Not Easily Broken",
+      "runtime": 100,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": "Bill Duke",
+      "year": 2009,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Notebook, The",
+      "runtime": 114,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Nick Cassavetes",
+      "year": 2004,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Now You See Me",
+      "runtime": 125,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "director": "Louis Leterrier",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Nuremberg",
+      "runtime": 149,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Historical"
+      ],
+      "director": "Krystin Ver Linden",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Nutty Professor, The",
+      "runtime": 95,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3.5,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Tom Shadyac",
+      "year": 1996,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Obsession",
+      "runtime": 109,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Horror",
+        "Supernatural"
+      ],
+      "director": "Curry Barker",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Oceans 8",
+      "runtime": 110,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Comedy",
+        "Heist"
+      ],
+      "director": "Gary Ross",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Odyssey",
+      "runtime": 173,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Oh Hi",
+      "runtime": 95,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Onur Tukel",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Olympus Has Fallen",
+      "runtime": 119,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "director": "Antoine Fuqua",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Once Upon A Time in Hollywood",
+      "runtime": 162,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "One Battle After Another",
+      "runtime": 162,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Paul Thomas Anderson",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "One Flew Over The Cuckoo's Nest",
+      "runtime": 134,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Milos Forman",
+      "year": 1975,
+      "decade": "1970s"
+    },
+    {
+      "type": "Movie",
+      "title": "One Night Only",
+      "runtime": 102,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Will Gluck",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "One of Them Days",
+      "runtime": 97,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Lawrence Lamont",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "One on One",
+      "seasons": 5,
+      "episodes": 113,
+      "est_hours": 84.75,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Oppenheimer",
+      "runtime": 180,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Historical",
+        "Biopic"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2023,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Opus",
+      "runtime": 104,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Mark Anthony Green",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Order, The",
+      "runtime": 116,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "director": "Justin Kurzel",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Out of Sight",
+      "runtime": 123,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Comedy",
+        "Romance",
+        "Thriller"
+      ],
+      "director": "Steven Soderbergh",
+      "year": 1998,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Out Of The Furnace",
+      "runtime": 116,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Scott Cooper",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Over Your Dead Body",
+      "runtime": 94,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror"
+      ],
+      "director": "Takashi Miike",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Parasite",
+      "runtime": 132,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Comedy"
+      ],
+      "director": "Bong Joon-ho",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Parent Hood",
+      "seasons": 5,
+      "episodes": 90,
+      "est_hours": 67.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Past Lives 2023",
+      "runtime": 106,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Celine Song",
+      "year": 2023,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Patrice O'Neal Killing Is Easy",
+      "runtime": 91,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Comedy",
+        "Documentary"
+      ],
+      "director": "Michael Bonfiglio",
+      "year": 2021,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Peacemaker 1997",
+      "runtime": 124,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "director": "Mimi Leder",
+      "year": 1997,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Perks Of Being A Wallflower, The",
+      "runtime": 103,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": "Stephen Chbosky",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Photograph, The",
+      "runtime": 106,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 2.5,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Stella Meghie",
+      "year": 2020,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Pianist, The",
+      "runtime": 149,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Biography",
+        "War"
+      ],
+      "director": "Roman Polanski",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Pitt, The",
+      "seasons": 2,
+      "episodes": 30,
+      "est_hours": 22.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Place Beyond The Pines, The",
+      "runtime": 140,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3.5,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Derek Cianfrance",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Poetic Justice",
+      "runtime": 109,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "John Singleton",
+      "year": 1993,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Pokemon",
+      "seasons": 2,
+      "episodes": 116,
+      "est_hours": 87,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "TV Show",
+      "title": "Power Rangers",
+      "seasons": 30,
+      "episodes": 973,
+      "est_hours": 729.8,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Preacher's Wife, The",
+      "runtime": 124,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "director": "Penny Marshall",
+      "year": 1996,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Prestige, The",
+      "runtime": 131,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2006,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Presumed Innocent 1990",
+      "runtime": 127,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "director": "Alan J. Pakula",
+      "year": 1990,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Primal Fear",
+      "runtime": 131,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "director": "Gregory Hoblit",
+      "year": 1996,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Primetime",
+      "runtime": 109,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "director": "Lance Oppenheim",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Prisoners",
+      "runtime": 153,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3,
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
+      "director": "Denis Villeneuve",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Project Hail Mary",
+      "runtime": 156,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Sci-Fi",
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Phil Lord & Christopher Miller",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Pulp Fiction",
+      "runtime": 148,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 1994,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Purple Rain",
+      "runtime": 107,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "director": "Albert Magnoli",
+      "year": 1984,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "Raging Bull",
+      "runtime": 129,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Drama",
+        "Sports",
+        "Biopic"
+      ],
+      "director": "Martin Scorsese",
+      "year": 1980,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "Real Pain, A",
+      "runtime": 90,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Jesse Eisenberg",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Rear Window",
+      "runtime": 114,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "director": "Alfred Hitchcock",
+      "year": 1954,
+      "decade": "1950s"
+    },
+    {
+      "type": "Movie",
+      "title": "Reminders of Him",
+      "runtime": 115,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "Noel Scheffner",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Rental 2020, The",
+      "runtime": 88,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Dave Franco",
+      "year": 2020,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Requiem for a Dream",
+      "runtime": 102,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3.5,
+      "genres": [
+        "Drama",
+        "Psychological"
+      ],
+      "director": "Darren Aronofsky",
+      "year": 2000,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Reservoir Dogs",
+      "runtime": 99,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Quentin Tarantino",
+      "year": 1992,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Resident Evil 2026",
+      "runtime": 94,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "director": "Zach Cregger",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Revenant",
+      "runtime": 156,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Western"
+      ],
+      "director": "Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu",
+      "year": 2015,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Revolutionary Road",
+      "runtime": 119,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": "Sam Mendes",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Rise Of The Planet Of The Apes",
+      "runtime": 105,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "director": "Rupert Wyatt",
+      "year": 2011,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Robin Hood Men in Tights",
+      "runtime": 104,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Comedy",
+        "Adventure"
+      ],
+      "director": "Mel Brooks",
+      "year": 1993,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Rocketman",
+      "runtime": 120,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Biopic",
+        "Musical"
+      ],
+      "director": "Dexter Fletcher",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Rounders",
+      "runtime": 121,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "director": "John Dahl",
+      "year": 1998,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Safe House",
+      "runtime": 115,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "director": "Daniel Espinosa",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sandlot",
+      "runtime": 101,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family",
+        "Sports"
+      ],
+      "director": "David Mickey Evans",
+      "year": 1993,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Saturday Night Fever",
+      "runtime": 118,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "director": "John Badham",
+      "year": 1977,
+      "decade": "1970s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Saved by the Bell",
+      "seasons": 4,
+      "episodes": 87,
+      "est_hours": 65.3,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Saw 1 [2004]",
+      "runtime": 103,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "James Wan",
+      "year": 2004,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Saw 2 [2005]",
+      "runtime": 92,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "Darren Lynn Bousman",
+      "year": 2005,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Saw 3 [2006]",
+      "runtime": 121,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "Darren Lynn Bousman",
+      "year": 2006,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Saw 4 [2007]",
+      "runtime": 96,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "Darren Lynn Bousman",
+      "year": 2007,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Saw 5 [2008]",
+      "runtime": 95,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "David Hackl",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Saw 6 [2009]",
+      "runtime": 92,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "Kevin Greutert",
+      "year": 2009,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Saw 7 [2010]",
+      "runtime": 90,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror"
+      ],
+      "director": "Kevin Greutert",
+      "year": 2010,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "School Daze",
+      "runtime": 121,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Musical"
+      ],
+      "director": "Spike Lee",
+      "year": 1988,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "Se7en",
+      "runtime": 127,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
+      "director": "David Fincher",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sean Diddy Combs The Reckoning-1",
+      "runtime": 59,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Documentary"
+      ],
+      "director": "Alexandria Stapleton",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sean Diddy Combs The Reckoning-2",
+      "runtime": 58,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Documentary"
+      ],
+      "director": "Alexandria Stapleton",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sean Diddy Combs The Reckoning-3",
+      "runtime": 53,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Documentary"
+      ],
+      "director": "Alexandria Stapleton",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sean Diddy Combs The Reckoning-4",
+      "runtime": 66,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Documentary"
+      ],
+      "director": "Alexandria Stapleton",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Seinfeld",
+      "seasons": 9,
+      "episodes": 180,
+      "est_hours": 135,
+      "status": "Completed",
+      "rating": 4.5,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Send Help",
+      "runtime": 113,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Nathan Fielder",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sentimental Value",
+      "runtime": 133,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Chris Messina",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Set It Off",
+      "runtime": 124,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Crime",
+        "Action",
+        "Drama"
+      ],
+      "director": "F. Gary Gray",
+      "year": 1996,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Seven Pounds",
+      "runtime": 123,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Gabriele Muccino",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Shawshank Redemption, The",
+      "runtime": 136,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Frank Darabont",
+      "year": 1994,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Shield, The",
+      "seasons": 7,
+      "episodes": 88,
+      "est_hours": 66,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Shutter Island",
+      "runtime": 138,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "director": "Martin Scorsese",
+      "year": 2010,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Silence Of The Lambs, The",
+      "runtime": 119,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Horror",
+        "Crime"
+      ],
+      "director": "Jonathan Demme",
+      "year": 1991,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Silver Linings Playbook",
+      "runtime": 122,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Romantic Comedy",
+        "Drama"
+      ],
+      "director": "David O. Russell",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sinners",
+      "runtime": 138,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4.5,
+      "genres": [
+        "Horror",
+        "Drama"
+      ],
+      "director": "Ryan Coogler",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Six Feet Under",
+      "seasons": 5,
+      "episodes": 63,
+      "est_hours": 47.3,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Sixth Sense, The",
+      "runtime": 107,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Drama"
+      ],
+      "director": "M. Night Shyamalan",
+      "year": 1999,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Skyfall",
+      "runtime": 143,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Spy"
+      ],
+      "director": "Sam Mendes",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sleepless",
+      "runtime": 95,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "director": "Alfonso Coronel",
+      "year": 2017,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sleepy Hollow",
+      "runtime": 105,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 2.5,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "director": "Tim Burton",
+      "year": 1999,
+      "decade": "1990s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Smart Guy",
+      "seasons": 3,
+      "episodes": 51,
+      "est_hours": 38.3,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Soldier's Story, A",
+      "runtime": 101,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "War"
+      ],
+      "director": "Norman Jewison",
+      "year": 1984,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "Someone Like You",
+      "runtime": 126,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Hannah Marks",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Song Sung Blue",
+      "runtime": 132,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Asif Kapadia",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Soul Food",
+      "seasons": 4,
+      "episodes": 74,
+      "est_hours": 55.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Speak No Evil",
+      "runtime": 98,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "James Watkins",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Split",
+      "runtime": 117,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "M. Night Shyamalan",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Splitsville",
+      "runtime": 105,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Judd Apatow",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Star is Born, A",
+      "runtime": 136,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "director": "Bradley Cooper",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Star Wars Episode I The Phantom Menace",
+      "runtime": 136,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "director": "George Lucas",
+      "year": 1999,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Star Wars Episode II Attack Of The Clones",
+      "runtime": 142,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "director": "George Lucas",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Star Wars Episode III Revenge of the Sith",
+      "runtime": 140,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "director": "George Lucas",
+      "year": 2005,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Star Wars Episode IV A New Hope",
+      "runtime": 125,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "director": "George Lucas",
+      "year": 1977,
+      "decade": "1970s"
+    },
+    {
+      "type": "Movie",
+      "title": "Star Wars Episode V The Empire Strikes Back",
+      "runtime": 127,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "director": "George Lucas",
+      "year": 1980,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "Star Wars Episode VI Return Of The Jedi",
+      "runtime": 135,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "director": "George Lucas",
+      "year": 1983,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "State Property",
+      "runtime": 88,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Abdul Malik Abbott",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "State Property 2",
+      "runtime": 95,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Damon Dash",
+      "year": 2005,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Step Brothers",
+      "runtime": 98,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Adam McKay",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Steve Harvey Show",
+      "seasons": 6,
+      "episodes": 122,
+      "est_hours": 91.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Still Alice",
+      "runtime": 102,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Richard Glatzer & Wash Westmoreland",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Straight Outta Compton",
+      "runtime": 167,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Biopic",
+        "Music"
+      ],
+      "director": "F. Gary Gray",
+      "year": 2015,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Stranger Than Fiction",
+      "runtime": 113,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "director": "Marc Forster",
+      "year": 2006,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Strangers Chapter 2, The",
+      "runtime": 98,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Renny Harlin",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Strangers Chapter 3, The",
+      "runtime": 91,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Renny Harlin",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Strangers Prey At Night, The",
+      "runtime": 86,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Johannes Roberts",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Strangers, The",
+      "runtime": 89,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Bryan Bertino",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Street Fighter",
+      "runtime": 119,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "director": "Kitao Sakurai",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Suits",
+      "seasons": 9,
+      "episodes": 134,
+      "est_hours": 100.5,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Sully",
+      "runtime": 96,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Biopic"
+      ],
+      "director": "Clint Eastwood",
+      "year": 2016,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Sunny Dancer",
+      "runtime": 106,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "George Jaques",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Superbad",
+      "runtime": 113,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Greg Mottola",
+      "year": 2007,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Take Me Home Tonight",
+      "runtime": 97,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "director": "Michael Dowse",
+      "year": 2011,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Taken",
+      "runtime": 93,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "director": "Pierre Morel",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Takers",
+      "runtime": 107,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3.5,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "director": "John Luessenhop",
+      "year": 2010,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Tales From the Hood",
+      "runtime": 98,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "director": "Rusty Cundieff",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Taxi Driver",
+      "runtime": 114,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Martin Scorsese",
+      "year": 1976,
+      "decade": "1970s"
+    },
+    {
+      "type": "Movie",
+      "title": "Temptation Confessions Of A Marriage Counselor",
+      "runtime": 111,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Tyler Perry",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Tenet",
+      "runtime": 150,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "director": "Christopher Nolan",
+      "year": 2020,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Terrifier 3",
+      "runtime": 125,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror",
+        "Slasher"
+      ],
+      "director": "Damien Leone",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "That Awkward Moment",
+      "runtime": 95,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Tom Gormican",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "The American Revolution (2025) - Episode 1",
+      "runtime": 113,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Documentary",
+        "Historical"
+      ],
+      "director": "Peter Schnall",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "The American Revolution (2025) - Episode 2",
+      "runtime": 121,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Documentary",
+        "Historical"
+      ],
+      "director": "Peter Schnall",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "The American Revolution (2025) - Episode 3",
+      "runtime": 112,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Documentary",
+        "Historical"
+      ],
+      "director": "Peter Schnall",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "The American Revolution (2025) - Episode 4",
+      "runtime": 113,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Documentary",
+        "Historical"
+      ],
+      "director": "Peter Schnall",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "The American Revolution (2025) - Episode 5",
+      "runtime": 111,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Documentary",
+        "Historical"
+      ],
+      "director": "Peter Schnall",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "The American Revolution (2025) - Episode 6",
+      "runtime": 128,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Documentary",
+        "Historical"
+      ],
+      "director": "Peter Schnall",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Theory of Everything, The",
+      "runtime": 123,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Biopic",
+        "Romance"
+      ],
+      "director": "James Marsh",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "There Will Be Blood",
+      "runtime": 158,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 4,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Paul Thomas Anderson",
+      "year": 2007,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "They Will Kill You",
+      "runtime": 94,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror"
+      ],
+      "director": "Kirill Sokolov",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Think Like A Man",
+      "runtime": 122,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Tim Story",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "This Is 40",
+      "runtime": 137,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3,
+      "genres": [
+        "Comedy"
+      ],
+      "director": "Judd Apatow",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Titantic",
+      "runtime": 195,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Historical"
+      ],
+      "director": "James Cameron",
+      "year": 1997,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Together",
+      "runtime": 102,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Michael Showalter",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Tony",
+      "runtime": 106,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3.5,
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Matt Johnson",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Tony",
+      "runtime": 106,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3.5,
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Matt Johnson",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Traffik",
+      "runtime": 97,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Deon Taylor",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Train Dreams",
+      "runtime": 104,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Clint Bentley",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Trap 2024",
+      "runtime": 105,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "M. Night Shyamalan",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Tree of Life, The",
+      "runtime": 139,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Terrence Malick",
+      "year": 2011,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Trust 2025",
+      "runtime": 86,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Mike Flanagan",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Two Lovers",
+      "runtime": 110,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "James Gray",
+      "year": 2008,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Uncut Gems",
+      "runtime": 135,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Safdie Brothers",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Undercover Brother",
+      "runtime": 86,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "director": "Malcolm D. Lee",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Undertone",
+      "runtime": 94,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 2,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Aneil Karia",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Unfaithful",
+      "runtime": 124,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Romance",
+        "Thriller",
+        "Drama"
+      ],
+      "director": "Adrian Lyne",
+      "year": 2002,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Union 2024, The",
+      "runtime": 109,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "director": "Julian Farino",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Until Dawn",
+      "runtime": 103,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror"
+      ],
+      "director": "David F. Sandberg",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Until Dawn 2025",
+      "runtime": 103,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror"
+      ],
+      "director": "David F. Sandberg",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Uprising The",
+      "runtime": 126,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Action",
+        "War",
+        "Drama"
+      ],
+      "director": "Kim Sang-man",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Us",
+      "runtime": 117,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Jordan Peele",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Usual Suspects, The",
+      "runtime": 106,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "director": "Bryan Singer",
+      "year": 1995,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Valentines Day",
+      "runtime": 124,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Garry Marshall",
+      "year": 2010,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Verity",
+      "runtime": 117,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Drama"
+      ],
+      "director": "Michael Showalter",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "War Of The Worlds",
+      "runtime": 112,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3,
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "director": "Steven Spielberg",
+      "year": 2005,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Warfare",
+      "runtime": 96,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "director": "Ray Mendoza & Alex Garland",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Waves",
+      "runtime": 136,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Trey Edward Shults",
+      "year": 2019,
+      "decade": "2010s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Wayans Bros",
+      "seasons": 5,
+      "episodes": 101,
+      "est_hours": 75.8,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "We Bury The Dead",
+      "runtime": 95,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Horror"
+      ],
+      "director": "Jeremy Kasten",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "We Live In Time",
+      "runtime": 108,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3.5,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "director": "John Crowley",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Weapons",
+      "runtime": 129,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "director": "Zach Cregger",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Wedding Banquet, The",
+      "runtime": 104,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "director": "Andrew Ahn",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "West Wing",
+      "seasons": 7,
+      "episodes": 155,
+      "est_hours": 116.3,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "What If (2013)",
+      "runtime": 99,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Michael Dowse",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "What's Love Got To Do With It",
+      "runtime": 118,
+      "status": "Favorite",
+      "podcast_candidate": "Yes",
+      "rating": 5,
+      "genres": [
+        "Drama",
+        "Biopic",
+        "Music"
+      ],
+      "director": "Brian Gibson",
+      "year": 1993,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "When Harry Met Sally",
+      "runtime": 95,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Rob Reiner",
+      "year": 1989,
+      "decade": "1980s"
+    },
+    {
+      "type": "Movie",
+      "title": "Whiplash",
+      "runtime": 102,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3.5,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "director": "Damien Chazelle",
+      "year": 2014,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Whistle",
+      "runtime": 100,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "David Yarovesky",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "White Men Can't Jump",
+      "runtime": 117,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 4,
+      "genres": [
+        "Comedy",
+        "Sports"
+      ],
+      "director": "Ron Shelton",
+      "year": 1992,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Why Did I Get Married 1",
+      "runtime": 118,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 4,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "director": "Tyler Perry",
+      "year": 2007,
+      "decade": "2000s"
+    },
+    {
+      "type": "Movie",
+      "title": "Why Did I Get Married 2",
+      "runtime": 121,
+      "status": "Watched",
+      "podcast_candidate": "Yes",
+      "rating": 3,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "director": "Tyler Perry",
+      "year": 2010,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Widows",
+      "runtime": 130,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Steve McQueen",
+      "year": 2018,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Wife Stalker",
+      "runtime": 87,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Thriller"
+      ],
+      "director": "Richard Ledes",
+      "year": 2024,
+      "decade": "2020s"
+    },
+    {
+      "type": "TV Show",
+      "title": "Wire, The",
+      "seasons": 5,
+      "episodes": 60,
+      "est_hours": 45,
+      "status": "Completed",
+      "rating": null,
+      "notes": ""
+    },
+    {
+      "type": "Movie",
+      "title": "Wiz 2015, The",
+      "runtime": 111,
+      "status": "Favorite",
+      "podcast_candidate": "No",
+      "rating": 5,
+      "genres": [
+        "Musical",
+        "Fantasy"
+      ],
+      "director": "Kenny Leon",
+      "year": 2015,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Wolf Of Wall Street",
+      "runtime": 180,
+      "status": "Watched",
+      "podcast_candidate": "No",
+      "rating": 3.5,
+      "genres": [
+        "Drama",
+        "Biopic",
+        "Crime"
+      ],
+      "director": "Martin Scorsese",
+      "year": 2013,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Wood, The",
+      "runtime": 107,
+      "status": "Favorite",
+      "podcast_candidate": "Already Done",
+      "rating": 5,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": "Rick Famuyiwa",
+      "year": 1999,
+      "decade": "1990s"
+    },
+    {
+      "type": "Movie",
+      "title": "Working Man, A",
+      "runtime": 116,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": "Robert Jury",
+      "year": 2025,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Worst Person in the World, The",
+      "runtime": 128,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Comedy"
+      ],
+      "director": "Joachim Trier",
+      "year": 2021,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Wuthering Heights",
+      "runtime": 136,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": "Andrea Arnold",
+      "year": 2011,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "You Can See Everything",
+      "runtime": 174,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Documentary"
+      ],
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "You're Next",
+      "runtime": 94,
+      "status": "Watched",
+      "podcast_candidate": "Already Done",
+      "rating": 3,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "director": "Adam Wingard",
+      "year": 2011,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "You, Me and Tuscany",
+      "runtime": 105,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Romantic Comedy"
+      ],
+      "director": "Kat Coiro",
+      "year": 2026,
+      "decade": "2020s"
+    },
+    {
+      "type": "Movie",
+      "title": "Zero Dark Thirty",
+      "runtime": 157,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "War"
+      ],
+      "director": "Kathryn Bigelow",
+      "year": 2012,
+      "decade": "2010s"
+    },
+    {
+      "type": "Movie",
+      "title": "Zodiac",
+      "runtime": 163,
+      "status": "To Watch",
+      "podcast_candidate": "No",
+      "rating": null,
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
+      "director": "David Fincher",
+      "year": 2007,
+      "decade": "2000s"
+    }
+  ]
+}

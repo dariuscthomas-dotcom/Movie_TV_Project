@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darius Media Collection Vault</title>
+  <style>
+    :root {
+      --bg: #0d1015;
+      --surface: #161b24;
+      --surface-hover: #1e2532;
+      --border: #283040;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --gold: #f59e0b;
+      --green: #10b981;
+      --purple: #8b5cf6;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px 16px 64px;
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 1.5rem; letter-spacing: -0.02em; }
+    .meta { font-size: 0.85rem; color: var(--muted); }
+
+    /* Search & Action Row */
+    .top-bar {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    input[type="search"] {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.98rem;
+      outline: none;
+    }
+    input[type="search"]:focus { border-color: var(--accent); }
+    .pick-btn {
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .pick-btn:hover { background: var(--accent-hover); }
+
+    /* Dropdown Filters */
+    .dropdowns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    select {
+      padding: 9px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.88rem;
+      outline: none;
+      cursor: pointer;
+    }
+    select:focus { border-color: var(--accent); }
+
+    /* Quick Pills */
+    .pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .pill {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .pill:hover { background: var(--surface-hover); color: var(--text); }
+    .pill.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Randomizer Spotlight */
+    #spotlight {
+      display: none;
+      background: linear-gradient(135deg, #172033, #1e293b);
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 18px;
+      position: relative;
+    }
+    #spotlight .eyebrow {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #60a5fa;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    #spotlight .pick-title { font-size: 1.25rem; font-weight: 700; }
+    #spotlight .pick-meta { font-size: 0.88rem; color: var(--muted); margin-top: 4px; }
+    #close-spotlight {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    /* Results Count */
+    .results-bar {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Grid & Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .title {
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+    .year {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.9rem;
+    }
+    .rating {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+    .sub-info {
+      font-size: 0.83rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 4px;
+    }
+    .tag {
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-weight: 600;
+      background: #222938;
+      color: #cbd5e1;
+    }
+    .tag.type-movie { background: #1e3a8a; color: #bfdbfe; }
+    .tag.type-tv { background: #065f46; color: #a7f3d0; }
+    .tag.status-towatch { background: #78350f; color: #fde68a; }
+    .tag.status-favorite { background: #4c1d95; color: #ddd6fe; }
+    .tag.status-trash { background: #7f1d1d; color: #fecaca; }
+    .tag.podcast-yes { background: #0f766e; color: #99f6e4; }
+    .tag.podcast-done { background: #334155; color: #94a3b8; }
+
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      color: var(--muted);
+      padding: 48px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Darius Media Collection Vault</h1>
+    <div class="meta" id="sync-meta">Loading catalog...</div>
+  </header>
+
+  <div class="top-bar">
+    <input type="search" id="search" placeholder="Search title, director, genre, or year..." />
+    <button class="pick-btn" id="random-btn">Pick Tonight's Watch</button>
+  </div>
+
+  <div class="dropdowns">
+    <select id="filter-genre">
+      <option value="">All Genres</option>
+    </select>
+    <select id="filter-decade">
+      <option value="">All Decades</option>
+    </select>
+    <select id="filter-runtime">
+      <option value="">Any Runtime</option>
+      <option value="100">Under 100 mins</option>
+      <option value="120">Under 2 hours (120m)</option>
+      <option value="150">Under 2.5 hours (150m)</option>
+    </select>
+    <select id="sort-by">
+      <option value="title">Sort: A – Z</option>
+      <option value="rating-desc">Sort: Highest Rated</option>
+      <option value="year-desc">Sort: Newest First</option>
+      <option value="runtime-asc">Sort: Shortest Runtime</option>
+    </select>
+  </div>
+
+  <div class="pills">
+    <button class="pill active" data-preset="all">All (<span id="c-all">0</span>)</button>
+    <button class="pill" data-preset="movies">Movies (<span id="c-movies">0</span>)</button>
+    <button class="pill" data-preset="tv">TV Shows (<span id="c-tv">0</span>)</button>
+    <button class="pill" data-preset="towatch">To Watch (<span id="c-towatch">0</span>)</button>
+    <button class="pill" data-preset="favorites">Favorites</button>
+    <button class="pill" data-preset="podcast">Podcast Candidates (<span id="c-podcast">0</span>)</button>
+  </div>
+
+  <div id="spotlight">
+    <button id="close-spotlight" title="Close">&times;</button>
+    <div class="eyebrow">Tonight's Random Selection</div>
+    <div class="pick-title" id="pick-title"></div>
+    <div class="pick-meta" id="pick-meta"></div>
+  </div>
+
+  <div class="results-bar">
+    <span id="showing-count">Showing 0 titles</span>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <script>
+    let allItems = [];
+    let activePreset = "all";
+
+    async function init() {
+      try {
+        const res = await fetch("./catalog.json");
+        const data = await res.json();
+        allItems = data.items || [];
+
+        document.getElementById("sync-meta").textContent =
+          `${data.stats.total} titles • Synced ${data.updated_at}`;
+        document.getElementById("c-all").textContent = data.stats.total;
+        document.getElementById("c-movies").textContent = data.stats.movies;
+        document.getElementById("c-tv").textContent = data.stats.tv_shows;
+        document.getElementById("c-towatch").textContent = data.stats.to_watch;
+        document.getElementById("c-podcast").textContent = data.stats.podcast_candidates;
+
+        populateDropdowns();
+        render();
+      } catch (err) {
+        document.getElementById("sync-meta").textContent =
+          "Error loading catalog.json. Run build_media_catalog.py first.";
+      }
+    }
+
+    function populateDropdowns() {
+      const genres = new Set();
+      const decades = new Set();
+
+      allItems.forEach(item => {
+        if (item.genres) item.genres.forEach(g => genres.add(g));
+        if (item.decade) decades.add(item.decade);
+      });
+
+      const genreSel = document.getElementById("filter-genre");
+      [...genres].sort().forEach(g => {
+        const opt = document.createElement("option");
+        opt.value = g;
+        opt.textContent = g;
+        genreSel.appendChild(opt);
+      });
+
+      const decadeSel = document.getElementById("filter-decade");
+      [...decades].sort().forEach(d => {
+        const opt = document.createElement("option");
+        opt.value = d;
+        opt.textContent = d;
+        decadeSel.appendChild(opt);
+      });
+    }
+
+    function getFiltered() {
+      const q = document.getElementById("search").value.toLowerCase().trim();
+      const genre = document.getElementById("filter-genre").value;
+      const decade = document.getElementById("filter-decade").value;
+      const maxRuntime = Number(document.getElementById("filter-runtime").value);
+      const sortBy = document.getElementById("sort-by").value;
+
+      let filtered = allItems.filter(item => {
+        if (activePreset === "movies" && item.type !== "Movie") return false;
+        if (activePreset === "tv" && item.type !== "TV Show") return false;
+        if (activePreset === "towatch" && item.status !== "To Watch") return false;
+        if (activePreset === "favorites" && item.status !== "Favorite") return false;
+        if (activePreset === "podcast" && item.podcast_candidate !== "Yes") return false;
+
+        if (genre && (!item.genres || !item.genres.includes(genre))) return false;
+        if (decade && item.decade !== decade) return false;
+        if (maxRuntime && (!item.runtime || item.runtime > maxRuntime)) return false;
+
+        if (q) {
+          const haystack = [
+            item.title,
+            item.director,
+            item.year ? String(item.year) : "",
+            ...(item.genres || [])
+          ].join(" ").toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortBy === "rating-desc") return (b.rating || 0) - (a.rating || 0);
+        if (sortBy === "year-desc") return (b.year || 0) - (a.year || 0);
+        if (sortBy === "runtime-asc") return (a.runtime || 999) - (b.runtime || 999);
+        return a.title.localeCompare(b.title);
+      });
+
+      return filtered;
+    }
+
+    function renderCard(item) {
+      const isMovie = item.type === "Movie";
+      const ratingBadge = item.rating ? `<div class="rating">★ ${item.rating}</div>` : "";
+      const yearStr = item.year ? `<span class="year">(${item.year})</span>` : "";
+
+      let subLine = "";
+      if (isMovie) {
+        const parts = [];
+        if (item.director) parts.push(`Dir. ${item.director}`);
+        if (item.runtime) parts.push(`${item.runtime} min`);
+        subLine = parts.join(" • ");
+      } else {
+        subLine = `${item.seasons} Seasons • ${item.episodes} Episodes (~${item.est_hours} hrs)`;
+      }
+
+      const tags = [];
+      tags.push(`<span class="tag ${isMovie ? "type-movie" : "type-tv"}">${item.type}</span>`);
+
+      if (item.status === "To Watch") tags.push(`<span class="tag status-towatch">To Watch</span>`);
+      else if (item.status === "Favorite") tags.push(`<span class="tag status-favorite">Favorite</span>`);
+      else if (item.status === "Trash") tags.push(`<span class="tag status-trash">Trash</span>`);
+
+      if (item.podcast_candidate === "Yes") {
+        tags.push(`<span class="tag podcast-yes">Podcast Candidate</span>`);
+      } else if (item.podcast_candidate === "Already Done") {
+        tags.push(`<span class="tag podcast-done">Reviewed on Pod</span>`);
+      }
+
+      if (item.genres) {
+        item.genres.forEach(g => tags.push(`<span class="tag">${g}</span>`));
+      }
+
+      return `
+        <div class="card">
+          <div>
+            <div class="card-header">
+              <div class="title">${item.title} ${yearStr}</div>
+              ${ratingBadge}
+            </div>
+            <div class="sub-info">${subLine}</div>
+          </div>
+          <div class="tags">${tags.join("")}</div>
+        </div>
+      `;
+    }
+
+    function render() {
+      const list = getFiltered();
+      document.getElementById("showing-count").textContent = `Showing ${list.length} title${list.length === 1 ? "" : "s"}`;
+      const grid = document.getElementById("grid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty">No titles match your current filters.</div>`;
+        return;
+      }
+      grid.innerHTML = list.map(renderCard).join("");
+    }
+
+    document.querySelectorAll(".pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activePreset = btn.dataset.preset;
+        render();
+      });
+    });
+
+    ["search", "filter-genre", "filter-decade", "filter-runtime", "sort-by"].forEach(id => {
+      document.getElementById(id).addEventListener("input", render);
+      document.getElementById(id).addEventListener("change", render);
+    });
+
+    document.getElementById("random-btn").addEventListener("click", () => {
+      const pool = getFiltered();
+      if (!pool.length) return;
+      const pick = pool[Math.floor(Math.random() * pool.length)];
+      document.getElementById("pick-title").textContent =
+        pick.year ? `${pick.title} (${pick.year})` : pick.title;
+      document.getElementById("pick-meta").textContent =
+        pick.type === "Movie"
+          ? `${pick.genres.join(", ")} • ${pick.runtime || "?"} min • Status: ${pick.status}`
+          : `TV Show • ${pick.seasons} Seasons (${pick.episodes} Episodes)`;
+      document.getElementById("spotlight").style.display = "block";
+    });
+
+    document.getElementById("close-spotlight").addEventListener("click", () => {
+      document.getElementById("spotlight").style.display = "none";
+    });
+
+    init();
+  </script>
+</body>
+</html>
