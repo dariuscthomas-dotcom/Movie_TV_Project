@@ -10,6 +10,7 @@
       --surface: #161b24;
       --surface-hover: #1e2532;
       --border: #283040;
+      --border-hover: #3b465c;
       --text: #f1f5f9;
       --muted: #94a3b8;
       --accent: #3b82f6;
@@ -69,6 +70,7 @@
       font-size: 0.92rem;
       cursor: pointer;
       white-space: nowrap;
+      transition: background 0.15s ease;
     }
     .pick-btn:hover { background: var(--accent-hover); }
 
@@ -107,6 +109,7 @@
       font-size: 0.84rem;
       font-weight: 500;
       cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
     }
     .pill:hover { background: var(--surface-hover); color: var(--text); }
     .pill.active {
@@ -147,14 +150,25 @@
       cursor: pointer;
     }
 
-    /* Results Count */
+    /* Results Count & Reset */
     .results-bar {
       font-size: 0.82rem;
       color: var(--muted);
       margin-bottom: 12px;
       display: flex;
       justify-content: space-between;
+      align-items: center;
     }
+    .reset-btn {
+      background: none;
+      border: none;
+      color: #60a5fa;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: none;
+    }
+    .reset-btn:hover { text-decoration: underline; }
 
     /* Grid & Cards */
     .grid {
@@ -170,8 +184,17 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
     }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-hover);
+      background: #191f2a;
+    }
+    .card.accent-favorite { border-left: 3px solid var(--purple); }
+    .card.accent-towatch { border-left: 3px solid var(--gold); }
+
     .card-header {
       display: flex;
       justify-content: space-between;
@@ -198,12 +221,13 @@
       font-size: 0.83rem;
       color: var(--muted);
       line-height: 1.4;
+      margin-top: 3px;
     }
     .tags {
       display: flex;
       flex-wrap: wrap;
       gap: 5px;
-      margin-top: 4px;
+      align-items: center;
     }
     .tag {
       font-size: 0.72rem;
@@ -212,6 +236,7 @@
       font-weight: 600;
       background: #222938;
       color: #cbd5e1;
+      line-height: 1.4;
     }
     .tag.type-movie { background: #1e3a8a; color: #bfdbfe; }
     .tag.type-tv { background: #065f46; color: #a7f3d0; }
@@ -264,7 +289,7 @@
     <button class="pill" data-preset="movies">Movies (<span id="c-movies">0</span>)</button>
     <button class="pill" data-preset="tv">TV Shows (<span id="c-tv">0</span>)</button>
     <button class="pill" data-preset="towatch">To Watch (<span id="c-towatch">0</span>)</button>
-    <button class="pill" data-preset="favorites">Favorites</button>
+    <button class="pill" data-preset="favorites">Favorites (<span id="c-favorites">0</span>)</button>
   </div>
 
   <div id="spotlight">
@@ -276,6 +301,7 @@
 
   <div class="results-bar">
     <span id="showing-count">Showing 0 titles</span>
+    <button class="reset-btn" id="reset-btn">Reset Filters</button>
   </div>
 
   <div class="grid" id="grid"></div>
@@ -290,12 +316,15 @@
         const data = await res.json();
         allItems = data.items || [];
 
+        const favCount = allItems.filter(i => i.status === "Favorite").length;
+
         document.getElementById("sync-meta").textContent =
           `${data.stats.total} titles • Synced ${data.updated_at}`;
         document.getElementById("c-all").textContent = data.stats.total;
         document.getElementById("c-movies").textContent = data.stats.movies;
         document.getElementById("c-tv").textContent = data.stats.tv_shows;
         document.getElementById("c-towatch").textContent = data.stats.to_watch;
+        document.getElementById("c-favorites").textContent = favCount;
 
         populateDropdowns();
         render();
@@ -331,12 +360,24 @@
       });
     }
 
+    function formatDisplayTitle(item) {
+      if (!item.year) return item.title;
+      // Avoid duplicate year if title already ends with "(YYYY)"
+      if (/\(\d{4}\)$/.test(item.title.trim())) return item.title;
+      return `${item.title} <span class="year">(${item.year})</span>`;
+    }
+
     function getFiltered() {
       const q = document.getElementById("search").value.toLowerCase().trim();
       const genre = document.getElementById("filter-genre").value;
       const decade = document.getElementById("filter-decade").value;
       const maxRuntime = Number(document.getElementById("filter-runtime").value);
       const sortBy = document.getElementById("sort-by").value;
+
+      const hasActiveFilters = Boolean(
+        q || genre || decade || maxRuntime || activePreset !== "all" || sortBy !== "title"
+      );
+      document.getElementById("reset-btn").style.display = hasActiveFilters ? "inline" : "none";
 
       let filtered = allItems.filter(item => {
         if (activePreset === "movies" && item.type !== "Movie") return false;
@@ -373,7 +414,6 @@
     function renderCard(item) {
       const isMovie = item.type === "Movie";
       const ratingBadge = item.rating ? `<div class="rating">★ ${item.rating}</div>` : "";
-      const yearStr = item.year ? `<span class="year">(${item.year})</span>` : "";
 
       let subLine = "";
       if (isMovie) {
@@ -388,19 +428,26 @@
       const tags = [];
       tags.push(`<span class="tag ${isMovie ? "type-movie" : "type-tv"}">${item.type}</span>`);
 
-      if (item.status === "To Watch") tags.push(`<span class="tag status-towatch">To Watch</span>`);
-      else if (item.status === "Favorite") tags.push(`<span class="tag status-favorite">Favorite</span>`);
-      else if (item.status === "Trash") tags.push(`<span class="tag status-trash">Trash</span>`);
+      let cardAccent = "";
+      if (item.status === "To Watch") {
+        tags.push(`<span class="tag status-towatch">To Watch</span>`);
+        cardAccent = "accent-towatch";
+      } else if (item.status === "Favorite") {
+        tags.push(`<span class="tag status-favorite">Favorite</span>`);
+        cardAccent = "accent-favorite";
+      } else if (item.status === "Trash") {
+        tags.push(`<span class="tag status-trash">Trash</span>`);
+      }
 
       if (item.genres) {
         item.genres.forEach(g => tags.push(`<span class="tag">${g}</span>`));
       }
 
       return `
-        <div class="card">
+        <div class="card ${cardAccent}">
           <div>
             <div class="card-header">
-              <div class="title">${item.title} ${yearStr}</div>
+              <div class="title">${formatDisplayTitle(item)}</div>
               ${ratingBadge}
             </div>
             <div class="sub-info">${subLine}</div>
@@ -435,12 +482,26 @@
       document.getElementById(id).addEventListener("change", render);
     });
 
+    document.getElementById("reset-btn").addEventListener("click", () => {
+      document.getElementById("search").value = "";
+      document.getElementById("filter-genre").value = "";
+      document.getElementById("filter-decade").value = "";
+      document.getElementById("filter-runtime").value = "";
+      document.getElementById("sort-by").value = "title";
+      document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+      document.querySelector('.pill[data-preset="all"]').classList.add("active");
+      activePreset = "all";
+      render();
+    });
+
     document.getElementById("random-btn").addEventListener("click", () => {
       const pool = getFiltered();
       if (!pool.length) return;
       const pick = pool[Math.floor(Math.random() * pool.length)];
-      document.getElementById("pick-title").textContent =
-        pick.year ? `${pick.title} (${pick.year})` : pick.title;
+      const cleanTitle = (pick.year && !/\(\d{4}\)$/.test(pick.title.trim()))
+        ? `${pick.title} (${pick.year})`
+        : pick.title;
+      document.getElementById("pick-title").textContent = cleanTitle;
       document.getElementById("pick-meta").textContent =
         pick.type === "Movie"
           ? `${pick.genres.join(", ")} • ${pick.runtime || "?"} min • Status: ${pick.status}`
