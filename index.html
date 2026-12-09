@@ -26,51 +26,138 @@
       background: var(--bg);
       color: var(--text);
       padding: 20px 16px 64px;
-      max-width: 1020px;
+      max-width: 1080px;
       margin: 0 auto;
     }
     header {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 10px;
       padding-bottom: 14px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       border-bottom: 1px solid var(--border);
     }
     h1 { font-size: 1.5rem; letter-spacing: -0.02em; }
-    .meta { font-size: 0.85rem; color: var(--muted); }
+    .meta { font-size: 0.84rem; color: var(--muted); }
+    .header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 
-    /* Search & Action Row */
-    .top-bar {
+    .btn-sm {
+      padding: 7px 11px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-sm:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+    .btn-xs {
+      padding: 4px 8px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-xs:hover { color: var(--text); border-color: var(--accent); }
+    .btn-xs.gold-btn {
+      border-color: rgba(245, 158, 11, 0.45);
+      color: #fcd34d;
+    }
+
+    /* Top Shelf: Tonight's Queue + Smart Picker */
+    .top-shelf {
       display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 10px;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 820px) {
+      .top-shelf { grid-template-columns: 1fr; }
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .panel-title {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .queue-list { display: flex; flex-direction: column; gap: 7px; }
+    .queue-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 7px;
+      padding: 8px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+    }
+
+    .picker-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr) auto;
+      gap: 6px;
+      margin-bottom: 9px;
+    }
+    @media (max-width: 640px) {
+      .picker-grid { grid-template-columns: 1fr; }
+    }
+    .pick-result {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      min-height: 62px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      font-size: 0.85rem;
+    }
+
+    /* Search Row */
+    .top-bar {
       margin-bottom: 12px;
     }
     input[type="search"] {
       width: 100%;
-      padding: 12px 14px;
+      padding: 11px 14px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       outline: none;
     }
     input[type="search"]:focus { border-color: var(--accent); }
     .pick-btn {
-      padding: 12px 16px;
+      padding: 9px 14px;
       border-radius: 8px;
       border: none;
       background: var(--accent);
       color: #fff;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.86rem;
       cursor: pointer;
       white-space: nowrap;
-      transition: background 0.15s ease;
     }
     .pick-btn:hover { background: var(--accent-hover); }
 
@@ -87,7 +174,7 @@
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       outline: none;
       cursor: pointer;
     }
@@ -98,7 +185,8 @@
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
+      align-items: center;
     }
     .pill {
       padding: 6px 13px;
@@ -106,10 +194,9 @@
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--muted);
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       font-weight: 500;
       cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease;
     }
     .pill:hover { background: var(--surface-hover); color: var(--text); }
     .pill.active {
@@ -118,36 +205,11 @@
       border-color: var(--text);
       font-weight: 600;
     }
-
-    /* Randomizer Spotlight */
-    #spotlight {
-      display: none;
-      background: linear-gradient(135deg, #172033, #1e293b);
-      border: 1px solid var(--accent);
-      border-radius: 10px;
-      padding: 16px;
-      margin-bottom: 18px;
-      position: relative;
-    }
-    #spotlight .eyebrow {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #60a5fa;
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-    #spotlight .pick-title { font-size: 1.25rem; font-weight: 700; }
-    #spotlight .pick-meta { font-size: 0.88rem; color: var(--muted); margin-top: 4px; }
-    #close-spotlight {
-      position: absolute;
-      top: 12px;
-      right: 14px;
-      background: none;
-      border: none;
-      color: var(--muted);
-      font-size: 1.1rem;
-      cursor: pointer;
+    .pill.toggle-pill.on {
+      border-color: var(--purple);
+      background: rgba(139, 92, 246, 0.18);
+      color: #ddd6fe;
+      font-weight: 600;
     }
 
     /* Results Count & Reset */
@@ -164,7 +226,7 @@
       border: none;
       color: #60a5fa;
       font-size: 0.82rem;
-      font-weight: 500;
+      font-weight: 600;
       cursor: pointer;
       display: none;
     }
@@ -184,7 +246,8 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
+      cursor: pointer;
       transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
     }
     .card:hover {
@@ -203,22 +266,22 @@
     }
     .title {
       font-weight: 600;
-      font-size: 1rem;
+      font-size: 0.98rem;
       line-height: 1.3;
     }
     .year {
       color: var(--muted);
       font-weight: 400;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
     .rating {
       color: var(--gold);
       font-weight: 700;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       white-space: nowrap;
     }
     .sub-info {
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       color: var(--muted);
       line-height: 1.4;
       margin-top: 3px;
@@ -230,7 +293,7 @@
       align-items: center;
     }
     .tag {
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       padding: 2px 8px;
       border-radius: 5px;
       font-weight: 600;
@@ -244,6 +307,61 @@
     .tag.status-favorite { background: #4c1d95; color: #ddd6fe; }
     .tag.status-trash { background: #7f1d1d; color: #fecaca; }
 
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      padding-top: 8px;
+      border-top: 1px solid #202736;
+    }
+    .status-select {
+      width: auto;
+      padding: 3px 7px;
+      font-size: 0.73rem;
+      border-radius: 5px;
+      background: var(--bg);
+      color: var(--muted);
+    }
+
+    /* Detail Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 13, 0.82);
+      z-index: 60;
+      padding: 24px 14px;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 540px;
+      width: 100%;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .detail-row {
+      font-size: 0.86rem;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+    .detail-row span { color: var(--muted); }
+
     .empty {
       grid-column: 1 / -1;
       text-align: center;
@@ -254,13 +372,56 @@
 </head>
 <body>
   <header>
-    <h1>Darius Media Collection Vault</h1>
-    <div class="meta" id="sync-meta">Loading catalog...</div>
+    <div>
+      <h1>Darius Media Collection Vault</h1>
+      <div class="meta" id="sync-meta">Loading catalog...</div>
+    </div>
+    <div class="header-actions">
+      <button class="btn-sm" id="reset-catalog-btn">Reset to catalog.json</button>
+      <button class="btn-sm" id="export-btn">Export JSON</button>
+    </div>
   </header>
+
+  <!-- Top Shelf: Tonight's Queue & Smart Picker -->
+  <section class="top-shelf">
+    <div class="panel">
+      <div class="panel-title">
+        <span>Tonight's Queue</span>
+        <span id="queue-count" style="color:var(--muted);font-weight:600;text-transform:none;">0 queued</span>
+      </div>
+      <div class="queue-list" id="tonight-queue"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">
+        <span>Pick Tonight's Watch</span>
+        <span style="color:var(--muted);font-weight:600;text-transform:none;">Filtered selection</span>
+      </div>
+      <div class="picker-grid">
+        <select id="pick-type">
+          <option value="">Any Type</option>
+          <option value="Movie">Movie</option>
+          <option value="TV Show">TV Show</option>
+        </select>
+        <select id="pick-genre">
+          <option value="">Any Genre</option>
+        </select>
+        <select id="pick-runtime">
+          <option value="">Any Runtime</option>
+          <option value="100">Under 100m</option>
+          <option value="120">Under 2h (120m)</option>
+          <option value="150">Under 2.5h (150m)</option>
+        </select>
+        <button class="pick-btn" id="random-btn">Pick</button>
+      </div>
+      <div class="pick-result" id="pick-result">
+        <span style="color:var(--muted);">Pick a format, genre, or runtime and roll a title for tonight.</span>
+      </div>
+    </div>
+  </section>
 
   <div class="top-bar">
     <input type="search" id="search" placeholder="Search title, director, genre, or year..." />
-    <button class="pick-btn" id="random-btn">Pick Tonight's Watch</button>
   </div>
 
   <div class="dropdowns">
@@ -290,13 +451,8 @@
     <button class="pill" data-preset="tv">TV Shows (<span id="c-tv">0</span>)</button>
     <button class="pill" data-preset="towatch">To Watch (<span id="c-towatch">0</span>)</button>
     <button class="pill" data-preset="favorites">Favorites (<span id="c-favorites">0</span>)</button>
-  </div>
-
-  <div id="spotlight">
-    <button id="close-spotlight" title="Close">&times;</button>
-    <div class="eyebrow">Tonight's Random Selection</div>
-    <div class="pick-title" id="pick-title"></div>
-    <div class="pick-meta" id="pick-meta"></div>
+    <button class="pill" data-preset="podcast">Podcast Picks (<span id="c-podcast">0</span>)</button>
+    <button class="pill toggle-pill" id="hide-anim-btn">Hide Animation</button>
   </div>
 
   <div class="results-bar">
@@ -306,31 +462,77 @@
 
   <div class="grid" id="grid"></div>
 
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="detail-modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <h2 id="dm-title" style="font-size:1.15rem;"></h2>
+          <div id="dm-sub" class="meta" style="margin-top:2px;"></div>
+        </div>
+        <button class="btn-xs" id="dm-close-btn">Close</button>
+      </div>
+      <div id="dm-body"></div>
+    </div>
+  </div>
+
   <script>
+    const STORAGE_KEY = "darius_media_vault_v1";
+    const QUEUE_KEY = "darius_tonight_queue_v1";
+
     let allItems = [];
+    let queueIds = JSON.parse(localStorage.getItem(QUEUE_KEY) || "[]");
     let activePreset = "all";
+    let hideAnimation = false;
+    let catalogUpdatedAt = "";
 
-    async function init() {
+    function ensureIds(items) {
+      return items.map((it, idx) => ({
+        ...it,
+        id: it.id || `${it.type === "TV Show" ? "tv" : "m"}_${idx}_${String(it.title).slice(0, 12)}`
+      }));
+    }
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(allItems));
+      localStorage.setItem(QUEUE_KEY, JSON.stringify(queueIds));
+    }
+
+    async function init(forceReset = false) {
       try {
-        const res = await fetch("./catalog.json");
+        const res = await fetch("./catalog.json?t=" + Date.now());
+        if (!res.ok) throw new Error("Failed to fetch catalog.json");
         const data = await res.json();
-        allItems = data.items || [];
+        catalogUpdatedAt = data.updated_at || "";
+        const freshItems = ensureIds(data.items || []);
 
-        const favCount = allItems.filter(i => i.status === "Favorite").length;
+        if (!forceReset) {
+          const cachedRaw = localStorage.getItem(STORAGE_KEY);
+          if (cachedRaw) {
+            const cached = JSON.parse(cachedRaw);
+            const statusMap = new Map(
+              cached.filter(x => x.manualStatus).map(x => [String(x.id), x.status])
+            );
+            allItems = freshItems.map(item => {
+              const st = statusMap.get(String(item.id));
+              return st ? { ...item, status: st, manualStatus: true } : item;
+            });
+            saveState();
+            populateDropdowns();
+            renderAll();
+            return;
+          }
+        }
 
-        document.getElementById("sync-meta").textContent =
-          `${data.stats.total} titles • Synced ${data.updated_at}`;
-        document.getElementById("c-all").textContent = data.stats.total;
-        document.getElementById("c-movies").textContent = data.stats.movies;
-        document.getElementById("c-tv").textContent = data.stats.tv_shows;
-        document.getElementById("c-towatch").textContent = data.stats.to_watch;
-        document.getElementById("c-favorites").textContent = favCount;
-
+        allItems = freshItems;
+        saveState();
         populateDropdowns();
-        render();
+        renderAll();
       } catch (err) {
-        document.getElementById("sync-meta").textContent =
-          "Error loading catalog.json. Run build_media_catalog.py first.";
+        const cachedRaw = localStorage.getItem(STORAGE_KEY);
+        allItems = cachedRaw ? JSON.parse(cachedRaw) : [];
+        populateDropdowns();
+        renderAll();
       }
     }
 
@@ -339,31 +541,130 @@
       const decades = new Set();
 
       allItems.forEach(item => {
-        if (item.genres) item.genres.forEach(g => genres.add(g));
+        if (item.genres) item.genres.forEach(g => {
+          if (g !== "TV Series") genres.add(g);
+        });
         if (item.decade) decades.add(item.decade);
       });
 
       const genreSel = document.getElementById("filter-genre");
+      const pickGenreSel = document.getElementById("pick-genre");
+      genreSel.innerHTML = `<option value="">All Genres</option>`;
+      pickGenreSel.innerHTML = `<option value="">Any Genre</option>`;
+
       [...genres].sort().forEach(g => {
-        const opt = document.createElement("option");
-        opt.value = g;
-        opt.textContent = g;
-        genreSel.appendChild(opt);
+        genreSel.innerHTML += `<option value="${g}">${g}</option>`;
+        pickGenreSel.innerHTML += `<option value="${g}">${g}</option>`;
       });
 
       const decadeSel = document.getElementById("filter-decade");
+      decadeSel.innerHTML = `<option value="">All Decades</option>`;
       [...decades].sort().forEach(d => {
-        const opt = document.createElement("option");
-        opt.value = d;
-        opt.textContent = d;
-        decadeSel.appendChild(opt);
+        decadeSel.innerHTML += `<option value="${d}">${d}</option>`;
       });
+    }
+
+    function updateCounts() {
+      const total = allItems.length;
+      const movies = allItems.filter(i => i.type === "Movie").length;
+      const tv = allItems.filter(i => i.type === "TV Show").length;
+      const toWatch = allItems.filter(i => i.status === "To Watch").length;
+      const favCount = allItems.filter(i => i.status === "Favorite").length;
+      const podCount = allItems.filter(i => i.podcast_candidate === "Yes").length;
+
+      document.getElementById("sync-meta").textContent =
+        `${total} titles (${movies} movies • ${tv} TV shows)${catalogUpdatedAt ? ` • Synced ${catalogUpdatedAt}` : ""}`;
+      document.getElementById("c-all").textContent = total;
+      document.getElementById("c-movies").textContent = movies;
+      document.getElementById("c-tv").textContent = tv;
+      document.getElementById("c-towatch").textContent = toWatch;
+      document.getElementById("c-favorites").textContent = favCount;
+      document.getElementById("c-podcast").textContent = podCount;
+    }
+
+    function setItemStatus(id, nextStatus) {
+      allItems = allItems.map(it =>
+        String(it.id) === String(id) ? { ...it, status: nextStatus, manualStatus: true } : it
+      );
+      if (nextStatus !== "To Watch") {
+        queueIds = queueIds.filter(qid => String(qid) !== String(id));
+      }
+      saveState();
+      renderAll();
+    }
+
+    function toggleQueue(id) {
+      const sid = String(id);
+      if (queueIds.includes(sid)) {
+        queueIds = queueIds.filter(x => x !== sid);
+      } else {
+        queueIds = [sid, ...queueIds.filter(x => x !== sid)].slice(0, 4);
+      }
+      saveState();
+      renderQueue();
+    }
+
+    function renderQueue() {
+      const queuedItems = queueIds
+        .map(id => allItems.find(it => String(it.id) === String(id)))
+        .filter(Boolean);
+
+      document.getElementById("queue-count").textContent = `${queuedItems.length} queued`;
+      const el = document.getElementById("tonight-queue");
+      el.innerHTML = queuedItems.length
+        ? queuedItems.map(it => `
+            <div class="queue-item">
+              <div>
+                <strong>${it.title}</strong>
+                <span class="meta"> ${it.year ? `(${it.year})` : ""} • ${it.type === "Movie" ? `${it.runtime || "?"}m` : `${it.seasons}S`}</span>
+              </div>
+              <div style="display:flex;gap:4px;">
+                <button class="btn-xs" onclick="setItemStatus('${it.id}', 'Watched')">Watched</button>
+                <button class="btn-xs" onclick="toggleQueue('${it.id}')">&times;</button>
+              </div>
+            </div>
+          `).join("")
+        : `<div class="meta">No titles queued yet. Click "+ Queue" on any To Watch card or Smart Pick result.</div>`;
+    }
+
+    function pickTonightWatch() {
+      const pType = document.getElementById("pick-type").value;
+      const pGenre = document.getElementById("pick-genre").value;
+      const pRuntime = Number(document.getElementById("pick-runtime").value);
+
+      const pool = allItems.filter(it => {
+        if (it.status !== "To Watch") return false;
+        if (hideAnimation && (it.genres || []).includes("Animation")) return false;
+        if (pType && it.type !== pType) return false;
+        if (pGenre && !(it.genres || []).includes(pGenre)) return false;
+        if (pRuntime && (!it.runtime || it.runtime > pRuntime)) return false;
+        return true;
+      });
+
+      const out = document.getElementById("pick-result");
+      if (!pool.length) {
+        out.innerHTML = `<span style="color:var(--muted);">No To Watch titles match those exact filters.</span>`;
+        return;
+      }
+
+      const pick = pool[Math.floor(Math.random() * pool.length)];
+      const infoLine = pick.type === "Movie"
+        ? `${pick.director || "Director N/A"} • ${pick.runtime || "?"} min • ${(pick.genres || []).join(", ")}`
+        : `${pick.seasons} Seasons • ${pick.episodes} Episodes (~${pick.est_hours} hrs)`;
+
+      out.innerHTML = `
+        <div style="font-weight:700;font-size:1rem;color:#93c5fd;">${pick.title} ${pick.year ? `<span class="year">(${pick.year})</span>` : ""}</div>
+        <div class="meta" style="margin-top:2px;">${infoLine}</div>
+        <div style="display:flex;gap:6px;margin-top:7px;">
+          <button class="btn-xs gold-btn" onclick="toggleQueue('${pick.id}')">+ Queue for Tonight</button>
+          <button class="btn-xs" onclick="setItemStatus('${pick.id}', 'Watched')">Mark Watched</button>
+        </div>
+      `;
     }
 
     function formatDisplayTitle(item) {
       if (!item.year) return item.title;
-      // Avoid duplicate year if title already ends with "(YYYY)"
-      if (/\(\d{4}\)$/.test(item.title.trim())) return item.title;
+      if (/\(\d{4}\)$/.test(item.title.trim()) || /\{\d{4}\}$/.test(item.title.trim())) return item.title;
       return `${item.title} <span class="year">(${item.year})</span>`;
     }
 
@@ -375,15 +676,17 @@
       const sortBy = document.getElementById("sort-by").value;
 
       const hasActiveFilters = Boolean(
-        q || genre || decade || maxRuntime || activePreset !== "all" || sortBy !== "title"
+        q || genre || decade || maxRuntime || activePreset !== "all" || hideAnimation || sortBy !== "title"
       );
       document.getElementById("reset-btn").style.display = hasActiveFilters ? "inline" : "none";
 
       let filtered = allItems.filter(item => {
+        if (hideAnimation && (item.genres || []).includes("Animation")) return false;
         if (activePreset === "movies" && item.type !== "Movie") return false;
         if (activePreset === "tv" && item.type !== "TV Show") return false;
         if (activePreset === "towatch" && item.status !== "To Watch") return false;
         if (activePreset === "favorites" && item.status !== "Favorite") return false;
+        if (activePreset === "podcast" && item.podcast_candidate !== "Yes") return false;
 
         if (genre && (!item.genres || !item.genres.includes(genre))) return false;
         if (decade && item.decade !== decade) return false;
@@ -392,7 +695,7 @@
         if (q) {
           const haystack = [
             item.title,
-            item.director,
+            item.director || "",
             item.year ? String(item.year) : "",
             ...(item.genres || [])
           ].join(" ").toLowerCase();
@@ -409,6 +712,30 @@
       });
 
       return filtered;
+    }
+
+    function openDetailModal(id) {
+      const item = allItems.find(x => String(x.id) === String(id));
+      if (!item) return;
+      document.getElementById("dm-title").textContent = item.title;
+      document.getElementById("dm-sub").textContent = `${item.type}${item.year ? ` • ${item.year}` : ""}`;
+
+      const rows = [];
+      if (item.type === "Movie") {
+        if (item.director) rows.push(`<div class="detail-row"><span>Director:</span> ${item.director}</div>`);
+        if (item.runtime) rows.push(`<div class="detail-row"><span>Runtime:</span> ${item.runtime} minutes</div>`);
+        if ((item.genres || []).length) rows.push(`<div class="detail-row"><span>Genres:</span> ${item.genres.join(", ")}</div>`);
+        if (item.podcast_candidate) rows.push(`<div class="detail-row"><span>Podcast Candidate:</span> ${item.podcast_candidate}</div>`);
+      } else {
+        rows.push(`<div class="detail-row"><span>Seasons:</span> ${item.seasons}</div>`);
+        rows.push(`<div class="detail-row"><span>Episodes:</span> ${item.episodes} (~${item.est_hours} hrs)</div>`);
+        if (item.notes) rows.push(`<div class="detail-row"><span>Notes:</span> ${item.notes}</div>`);
+      }
+      if (item.rating) rows.push(`<div class="detail-row"><span>Rating:</span> ★ ${item.rating}</div>`);
+      rows.push(`<div class="detail-row"><span>Status:</span> ${item.status}</div>`);
+
+      document.getElementById("dm-body").innerHTML = rows.join("");
+      document.getElementById("detail-modal").classList.add("open");
     }
 
     function renderCard(item) {
@@ -439,12 +766,16 @@
         tags.push(`<span class="tag status-trash">Trash</span>`);
       }
 
-      if (item.genres) {
-        item.genres.forEach(g => tags.push(`<span class="tag">${g}</span>`));
-      }
+      (item.genres || []).forEach(g => {
+        if (g !== "TV Series") tags.push(`<span class="tag">${g}</span>`);
+      });
+
+      const statusOptions = isMovie
+        ? ["To Watch", "Watched", "Favorite", "Trash"]
+        : ["Completed", "Watching", "To Watch"];
 
       return `
-        <div class="card ${cardAccent}">
+        <div class="card ${cardAccent}" onclick="if(!event.target.closest('select,button')) openDetailModal('${item.id}')">
           <div>
             <div class="card-header">
               <div class="title">${formatDisplayTitle(item)}</div>
@@ -453,13 +784,20 @@
             <div class="sub-info">${subLine}</div>
           </div>
           <div class="tags">${tags.join("")}</div>
+          <div class="card-footer">
+            <select class="status-select" onchange="setItemStatus('${item.id}', this.value)">
+              ${statusOptions.map(st => `<option value="${st}" ${item.status === st ? "selected" : ""}>${st}</option>`).join("")}
+            </select>
+            ${item.status === "To Watch" ? `<button class="btn-xs gold-btn" onclick="toggleQueue('${item.id}')">+ Queue</button>` : ""}
+          </div>
         </div>
       `;
     }
 
-    function render() {
+    function renderGrid() {
       const list = getFiltered();
-      document.getElementById("showing-count").textContent = `Showing ${list.length} title${list.length === 1 ? "" : "s"}`;
+      document.getElementById("showing-count").textContent =
+        `Showing ${list.length} title${list.length === 1 ? "" : "s"}`;
       const grid = document.getElementById("grid");
       if (!list.length) {
         grid.innerHTML = `<div class="empty">No titles match your current filters.</div>`;
@@ -468,18 +806,30 @@
       grid.innerHTML = list.map(renderCard).join("");
     }
 
-    document.querySelectorAll(".pill").forEach(btn => {
+    function renderAll() {
+      updateCounts();
+      renderQueue();
+      renderGrid();
+    }
+
+    document.querySelectorAll(".pill[data-preset]").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".pill[data-preset]").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         activePreset = btn.dataset.preset;
-        render();
+        renderGrid();
       });
     });
 
+    document.getElementById("hide-anim-btn").addEventListener("click", e => {
+      hideAnimation = !hideAnimation;
+      e.target.classList.toggle("on", hideAnimation);
+      renderGrid();
+    });
+
     ["search", "filter-genre", "filter-decade", "filter-runtime", "sort-by"].forEach(id => {
-      document.getElementById(id).addEventListener("input", render);
-      document.getElementById(id).addEventListener("change", render);
+      document.getElementById(id).addEventListener("input", renderGrid);
+      document.getElementById(id).addEventListener("change", renderGrid);
     });
 
     document.getElementById("reset-btn").addEventListener("click", () => {
@@ -488,32 +838,39 @@
       document.getElementById("filter-decade").value = "";
       document.getElementById("filter-runtime").value = "";
       document.getElementById("sort-by").value = "title";
-      document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".pill[data-preset]").forEach(b => b.classList.remove("active"));
       document.querySelector('.pill[data-preset="all"]').classList.add("active");
       activePreset = "all";
-      render();
+      hideAnimation = false;
+      document.getElementById("hide-anim-btn").classList.remove("on");
+      renderGrid();
     });
 
-    document.getElementById("random-btn").addEventListener("click", () => {
-      const pool = getFiltered();
-      if (!pool.length) return;
-      const pick = pool[Math.floor(Math.random() * pool.length)];
-      const cleanTitle = (pick.year && !/\(\d{4}\)$/.test(pick.title.trim()))
-        ? `${pick.title} (${pick.year})`
-        : pick.title;
-      document.getElementById("pick-title").textContent = cleanTitle;
-      document.getElementById("pick-meta").textContent =
-        pick.type === "Movie"
-          ? `${pick.genres.join(", ")} • ${pick.runtime || "?"} min • Status: ${pick.status}`
-          : `TV Show • ${pick.seasons} Seasons (${pick.episodes} Episodes)`;
-      document.getElementById("spotlight").style.display = "block";
+    document.getElementById("random-btn").addEventListener("click", pickTonightWatch);
+
+    document.getElementById("dm-close-btn").addEventListener("click", () => {
+      document.getElementById("detail-modal").classList.remove("open");
+    });
+    document.getElementById("detail-modal").addEventListener("click", e => {
+      if (e.target.id === "detail-modal") document.getElementById("detail-modal").classList.remove("open");
     });
 
-    document.getElementById("close-spotlight").addEventListener("click", () => {
-      document.getElementById("spotlight").style.display = "none";
+    document.getElementById("reset-catalog-btn").addEventListener("click", () => {
+      localStorage.removeItem(STORAGE_KEY);
+      init(true);
     });
 
-    init();
+    document.getElementById("export-btn").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify({ updated_at: catalogUpdatedAt, items: allItems }, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "darius-media-vault.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    init(false);
   </script>
 </body>
 </html>
