@@ -1,20 +1,22 @@
 {
-  "updated_at": "2026-12-08 09:31 AM",
+  "updated_at": "2026-12-09 03:38 PM",
   "stats": {
-    "total": 467,
-    "movies": 424,
+    "total": 463,
+    "movies": 420,
     "tv_shows": 43,
-    "to_watch": 181,
+    "to_watch": 178,
+    "favorites": 55,
     "podcast_candidates": 44
   },
   "items": [
     {
+      "id": "m_3",
       "type": "Movie",
       "title": "10 Cloverfield Lane",
       "runtime": 104,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Sci-Fi",
         "Thriller"
@@ -24,6 +26,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_4",
       "type": "Movie",
       "title": "100 Nights of Hero",
       "runtime": 92,
@@ -39,12 +42,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_5",
       "type": "Movie",
       "title": "12 Angry Men",
       "runtime": 96,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama",
         "Courtroom"
@@ -54,6 +58,7 @@
       "decade": "1950s"
     },
     {
+      "id": "m_6",
       "type": "Movie",
       "title": "12 Years A Slave",
       "runtime": 134,
@@ -69,12 +74,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_1",
       "type": "Movie",
       "title": "1917",
       "runtime": 119,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "War",
         "Drama"
@@ -84,6 +90,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_7",
       "type": "Movie",
       "title": "1992 (2024)",
       "runtime": 97,
@@ -98,27 +105,29 @@
       "decade": "2020s"
     },
     {
+      "id": "m_8",
       "type": "Movie",
       "title": "2 Guns",
       "runtime": 109,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Action",
         "Comedy"
       ],
-      "director": "Baltasar Korm\u00e1kur",
+      "director": "Baltasar Korm kur",
       "year": 2013,
       "decade": "2010s"
     },
     {
+      "id": "m_9",
       "type": "Movie",
       "title": "2002 Friday After Next",
       "runtime": 84,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Comedy"
       ],
@@ -127,6 +136,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_2",
       "type": "Movie",
       "title": "2012",
       "runtime": 151,
@@ -142,6 +152,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_10",
       "type": "Movie",
       "title": "21 Bridges",
       "runtime": 99,
@@ -158,6 +169,7 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_0",
       "type": "TV Show",
       "title": "24",
       "seasons": 8,
@@ -165,9 +177,13 @@
       "est_hours": 147.8,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_11",
       "type": "Movie",
       "title": "28 Days Later",
       "runtime": 113,
@@ -183,6 +199,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_12",
       "type": "Movie",
       "title": "28 Weeks Later",
       "runtime": 100,
@@ -198,12 +215,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_0",
       "type": "Movie",
       "title": "300",
       "runtime": 117,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Action",
         "War"
@@ -213,12 +231,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_13",
       "type": "Movie",
       "title": "500 Days of Summer",
       "runtime": 95,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romantic Comedy",
         "Drama"
@@ -228,6 +247,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_14",
       "type": "Movie",
       "title": "About Last Night",
       "runtime": 100,
@@ -242,12 +262,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_15",
       "type": "Movie",
       "title": "About Time",
       "runtime": 123,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romantic Comedy",
         "Sci-Fi"
@@ -257,6 +278,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_16",
       "type": "Movie",
       "title": "Accountant, The",
       "runtime": 128,
@@ -272,6 +294,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_17",
       "type": "Movie",
       "title": "All the President's Men",
       "runtime": 138,
@@ -288,6 +311,7 @@
       "decade": "1970s"
     },
     {
+      "id": "m_18",
       "type": "Movie",
       "title": "Allied",
       "runtime": 125,
@@ -304,6 +328,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_19",
       "type": "Movie",
       "title": "Amateur, The",
       "runtime": 123,
@@ -318,12 +343,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_20",
       "type": "Movie",
       "title": "Amber Alert",
       "runtime": 90,
       "status": "Trash",
       "podcast_candidate": "No",
-      "rating": 1,
+      "rating": 1.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -333,12 +359,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_21",
       "type": "Movie",
       "title": "American Beauty",
       "runtime": 122,
       "status": "Trash",
       "podcast_candidate": "Already Done",
-      "rating": 1,
+      "rating": 1.0,
       "genres": [
         "Drama"
       ],
@@ -347,12 +374,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_22",
       "type": "Movie",
       "title": "American History X",
       "runtime": 119,
       "status": "To Watch",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Crime"
@@ -362,6 +390,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_23",
       "type": "Movie",
       "title": "American Hustle",
       "runtime": 133,
@@ -377,6 +406,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_24",
       "type": "Movie",
       "title": "American Psycho",
       "runtime": 102,
@@ -392,6 +422,7 @@
       "decade": "2000s"
     },
     {
+      "id": "tv_1",
       "type": "TV Show",
       "title": "Americans, The",
       "seasons": 6,
@@ -399,9 +430,13 @@
       "est_hours": 56.3,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_25",
       "type": "Movie",
       "title": "Anatomy of a Fall",
       "runtime": 151,
@@ -417,6 +452,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_26",
       "type": "Movie",
       "title": "Anchorman 2004",
       "runtime": 109,
@@ -431,6 +467,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_27",
       "type": "Movie",
       "title": "Annie Hall 1977",
       "runtime": 93,
@@ -445,12 +482,13 @@
       "decade": "1970s"
     },
     {
+      "id": "m_28",
       "type": "Movie",
       "title": "Anora",
       "runtime": 139,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Romance"
@@ -460,12 +498,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_29",
       "type": "Movie",
       "title": "Arachnophobia",
       "runtime": 110,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Horror",
         "Comedy"
@@ -475,6 +514,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_30",
       "type": "Movie",
       "title": "Argo",
       "runtime": 120,
@@ -491,12 +531,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_31",
       "type": "Movie",
       "title": "Arrival",
       "runtime": 116,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Sci-Fi",
         "Drama"
@@ -506,6 +547,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_32",
       "type": "Movie",
       "title": "Assessment, The",
       "runtime": 114,
@@ -515,11 +557,12 @@
       "genres": [
         "Drama"
       ],
-      "director": "Fleur Fortun\u00e9",
+      "director": "Fleur Fortun‚",
       "year": 2024,
       "decade": "2020s"
     },
     {
+      "id": "m_33",
       "type": "Movie",
       "title": "Aviator, The",
       "runtime": 170,
@@ -535,12 +578,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_34",
       "type": "Movie",
       "title": "Baby Boy",
       "runtime": 130,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Crime"
@@ -550,12 +594,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_35",
       "type": "Movie",
       "title": "Baby Driver",
       "runtime": 113,
       "status": "Trash",
       "podcast_candidate": "No",
-      "rating": 1,
+      "rating": 1.0,
       "genres": [
         "Action",
         "Crime"
@@ -565,12 +610,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_36",
       "type": "Movie",
       "title": "Backrooms",
       "runtime": 110,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 1,
+      "rating": 1.0,
       "genres": [
         "Sci-Fi",
         "Horror"
@@ -580,6 +626,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_37",
       "type": "Movie",
       "title": "Bad Boys for Life",
       "runtime": 124,
@@ -595,6 +642,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_38",
       "type": "Movie",
       "title": "Bad Boys Ride or Die",
       "runtime": 116,
@@ -610,6 +658,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_39",
       "type": "Movie",
       "title": "Baps",
       "runtime": 92,
@@ -624,6 +673,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_40",
       "type": "Movie",
       "title": "Batman Begins",
       "runtime": 140,
@@ -640,6 +690,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_41",
       "type": "Movie",
       "title": "Before Midnight",
       "runtime": 109,
@@ -655,12 +706,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_42",
       "type": "Movie",
       "title": "Before Sunrise",
       "runtime": 101,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romance",
         "Drama"
@@ -670,12 +722,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_43",
       "type": "Movie",
       "title": "Before Sunset",
       "runtime": 80,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romance",
         "Drama"
@@ -685,12 +738,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_44",
       "type": "Movie",
       "title": "Belly",
       "runtime": 96,
       "status": "Trash",
       "podcast_candidate": "No",
-      "rating": 1,
+      "rating": 1.0,
       "genres": [
         "Crime",
         "Drama"
@@ -700,12 +754,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_45",
       "type": "Movie",
       "title": "Best Man Holiday, The",
       "runtime": 123,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Comedy",
         "Drama"
@@ -715,6 +770,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_46",
       "type": "Movie",
       "title": "Best Man, The",
       "runtime": 121,
@@ -731,12 +787,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_47",
       "type": "Movie",
       "title": "Best of Me",
       "runtime": 118,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Romance",
         "Drama"
@@ -746,16 +803,21 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_2",
       "type": "TV Show",
       "title": "Big Bang Theory",
       "seasons": 12,
       "episodes": 279,
       "est_hours": 209.3,
       "status": "Completed",
-      "rating": 4,
+      "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_48",
       "type": "Movie",
       "title": "Black Bag",
       "runtime": 94,
@@ -770,6 +832,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_49",
       "type": "Movie",
       "title": "Blackening, The",
       "runtime": 97,
@@ -785,6 +848,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_50",
       "type": "Movie",
       "title": "Blankman",
       "runtime": 96,
@@ -800,6 +864,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_51",
       "type": "Movie",
       "title": "Blue Heron",
       "runtime": 91,
@@ -814,12 +879,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_52",
       "type": "Movie",
       "title": "Blue Valentine",
       "runtime": 112,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romance",
         "Drama"
@@ -829,12 +895,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_53",
       "type": "Movie",
       "title": "Bobby Brown Story Part 1",
       "runtime": 100,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Biopic"
@@ -844,12 +911,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_54",
       "type": "Movie",
       "title": "Bobby Brown Story Part 2",
       "runtime": 101,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Biopic"
@@ -859,6 +927,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_55",
       "type": "Movie",
       "title": "Bohemian Rhapsody",
       "runtime": 135,
@@ -875,12 +944,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_56",
       "type": "Movie",
       "title": "Bone Lake",
       "runtime": 94,
       "status": "Trash",
       "podcast_candidate": "No",
-      "rating": 1,
+      "rating": 1.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -890,12 +960,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_57",
       "type": "Movie",
       "title": "Boomerang",
       "runtime": 117,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -904,6 +975,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_58",
       "type": "Movie",
       "title": "Boyhood",
       "runtime": 166,
@@ -918,6 +990,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_59",
       "type": "Movie",
       "title": "Boyz N The Hood",
       "runtime": 112,
@@ -933,21 +1006,7 @@
       "decade": "1990s"
     },
     {
-      "type": "Movie",
-      "title": "Boyz N The Hood",
-      "runtime": 112,
-      "status": "To Watch",
-      "podcast_candidate": "No",
-      "rating": null,
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "director": "John Singleton",
-      "year": 1991,
-      "decade": "1990s"
-    },
-    {
+      "id": "m_61",
       "type": "Movie",
       "title": "Breadwinner, The",
       "runtime": 94,
@@ -963,6 +1022,7 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_3",
       "type": "TV Show",
       "title": "Breaking Bad",
       "seasons": 5,
@@ -970,15 +1030,19 @@
       "est_hours": 46.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_62",
       "type": "Movie",
       "title": "Bridges of Madison County",
       "runtime": 135,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Romance"
@@ -988,6 +1052,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_63",
       "type": "Movie",
       "title": "Brown Sugar",
       "runtime": 109,
@@ -1002,6 +1067,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_64",
       "type": "Movie",
       "title": "Brutalist, The",
       "runtime": 215,
@@ -1016,12 +1082,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_65",
       "type": "Movie",
       "title": "Bugonia",
       "runtime": 120,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy",
         "Sci-Fi"
@@ -1031,12 +1098,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_66",
       "type": "Movie",
       "title": "Butler, The",
       "runtime": 132,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Historical"
@@ -1046,6 +1114,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_67",
       "type": "Movie",
       "title": "By Any Means",
       "runtime": 107,
@@ -1062,6 +1131,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_68",
       "type": "Movie",
       "title": "Call Me By Your Name",
       "runtime": 132,
@@ -1077,6 +1147,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_69",
       "type": "Movie",
       "title": "Call, The",
       "runtime": 94,
@@ -1091,6 +1162,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_70",
       "type": "Movie",
       "title": "Carol",
       "runtime": 118,
@@ -1106,6 +1178,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_71",
       "type": "Movie",
       "title": "Casablanca",
       "runtime": 103,
@@ -1122,12 +1195,13 @@
       "decade": "1940s"
     },
     {
+      "id": "m_72",
       "type": "Movie",
       "title": "Casino",
       "runtime": 171,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Crime",
         "Drama"
@@ -1137,12 +1211,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_73",
       "type": "Movie",
       "title": "Cast Away",
       "runtime": 144,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Adventure"
@@ -1152,6 +1227,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_74",
       "type": "Movie",
       "title": "Challengers",
       "runtime": 131,
@@ -1168,6 +1244,7 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_4",
       "type": "TV Show",
       "title": "Chappelle Show",
       "seasons": 2,
@@ -1175,9 +1252,13 @@
       "est_hours": 19.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_75",
       "type": "Movie",
       "title": "Children of Men",
       "runtime": 109,
@@ -1189,11 +1270,12 @@
         "Drama",
         "Dystopian"
       ],
-      "director": "Alfonso Cuar\u00f3n",
+      "director": "Alfonso Cuar¢n",
       "year": 2006,
       "decade": "2000s"
     },
     {
+      "id": "m_76",
       "type": "Movie",
       "title": "Christy",
       "runtime": 135,
@@ -1208,6 +1290,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_77",
       "type": "Movie",
       "title": "Citizen Kane",
       "runtime": 119,
@@ -1222,6 +1305,7 @@
       "decade": "1940s"
     },
     {
+      "id": "m_78",
       "type": "Movie",
       "title": "City of God",
       "runtime": 130,
@@ -1237,6 +1321,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_79",
       "type": "Movie",
       "title": "Civil War",
       "runtime": 109,
@@ -1253,6 +1338,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_80",
       "type": "Movie",
       "title": "Cold Storage",
       "runtime": 92,
@@ -1267,6 +1353,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_81",
       "type": "Movie",
       "title": "Collateral",
       "runtime": 120,
@@ -1282,6 +1369,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_82",
       "type": "Movie",
       "title": "Collateral Beauty",
       "runtime": 97,
@@ -1296,6 +1384,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_83",
       "type": "Movie",
       "title": "Coming To America",
       "runtime": 117,
@@ -1311,12 +1400,13 @@
       "decade": "1980s"
     },
     {
+      "id": "m_84",
       "type": "Movie",
       "title": "Coneheads",
       "runtime": 88,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy",
         "Sci-Fi"
@@ -1326,12 +1416,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_85",
       "type": "Movie",
       "title": "Conjuring, The",
       "runtime": 112,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Horror"
       ],
@@ -1340,6 +1431,7 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_5",
       "type": "TV Show",
       "title": "Cosby Show, The",
       "seasons": 8,
@@ -1347,15 +1439,19 @@
       "est_hours": 150.8,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_86",
       "type": "Movie",
       "title": "Couples Weekend",
       "runtime": 94,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Comedy",
         "Drama"
@@ -1365,12 +1461,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_87",
       "type": "Movie",
       "title": "Crazy Stupid Love",
       "runtime": 118,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -1379,12 +1476,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_88",
       "type": "Movie",
       "title": "Creed",
       "runtime": 133,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Sports"
@@ -1394,12 +1492,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_89",
       "type": "Movie",
       "title": "Creed II",
       "runtime": 130,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Drama",
         "Sports"
@@ -1409,6 +1508,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_90",
       "type": "Movie",
       "title": "Crooklyn",
       "runtime": 114,
@@ -1424,16 +1524,21 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_6",
       "type": "TV Show",
       "title": "CSI: NY",
       "seasons": 5,
       "episodes": 111,
       "est_hours": 83.3,
       "status": "Completed",
-      "rating": 4,
+      "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_91",
       "type": "Movie",
       "title": "Curious Case Of Benjamin Button, The",
       "runtime": 166,
@@ -1450,6 +1555,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_92",
       "type": "Movie",
       "title": "Dallas Buyers Club",
       "runtime": 117,
@@ -1460,11 +1566,12 @@
         "Drama",
         "Biopic"
       ],
-      "director": "Jean-Marc Vall\u00e9e",
+      "director": "Jean-Marc Vall‚e",
       "year": 2013,
       "decade": "2010s"
     },
     {
+      "id": "m_93",
       "type": "Movie",
       "title": "Dark Knight Rises, The",
       "runtime": 164,
@@ -1482,12 +1589,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_94",
       "type": "Movie",
       "title": "Dark Knight, The",
       "runtime": 152,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Action",
         "Crime",
@@ -1499,6 +1607,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_95",
       "type": "Movie",
       "title": "Dazed and Confused",
       "runtime": 102,
@@ -1514,6 +1623,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_96",
       "type": "Movie",
       "title": "Dead Man Down",
       "runtime": 118,
@@ -1529,6 +1639,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_97",
       "type": "Movie",
       "title": "Dead Presidents",
       "runtime": 119,
@@ -1544,6 +1655,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_98",
       "type": "Movie",
       "title": "Death Proof",
       "runtime": 114,
@@ -1560,12 +1672,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_99",
       "type": "Movie",
       "title": "Departed, The",
       "runtime": 151,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Crime",
         "Drama",
@@ -1576,12 +1689,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_100",
       "type": "Movie",
       "title": "Devil In A Blue Dress",
       "runtime": 102,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Crime",
         "Mystery",
@@ -1592,12 +1706,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_101",
       "type": "Movie",
       "title": "Devil Wears Prada 2, The",
       "runtime": 119,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Comedy",
         "Drama"
@@ -1607,12 +1722,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_102",
       "type": "Movie",
       "title": "Devil Wears Prada, The",
       "runtime": 109,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy",
         "Drama"
@@ -1622,6 +1738,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_103",
       "type": "Movie",
       "title": "Die My Love",
       "runtime": 119,
@@ -1636,6 +1753,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_104",
       "type": "Movie",
       "title": "Different Man, A",
       "runtime": 112,
@@ -1650,6 +1768,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_105",
       "type": "Movie",
       "title": "Disclosure Day",
       "runtime": 145,
@@ -1665,12 +1784,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_106",
       "type": "Movie",
       "title": "Django Unchained",
       "runtime": 165,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Western",
         "Action"
@@ -1680,6 +1800,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_107",
       "type": "Movie",
       "title": "Do the Right Thing",
       "runtime": 120,
@@ -1695,6 +1816,7 @@
       "decade": "1980s"
     },
     {
+      "id": "m_108",
       "type": "Movie",
       "title": "Dog Stars",
       "runtime": 118,
@@ -1711,21 +1833,23 @@
       "decade": "2020s"
     },
     {
+      "id": "m_109",
       "type": "Movie",
       "title": "Don't Breathe",
       "runtime": 88,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Horror",
         "Thriller"
       ],
-      "director": "Fede \u00c1lvarez",
+      "director": "Fede ?lvarez",
       "year": 2016,
       "decade": "2010s"
     },
     {
+      "id": "m_110",
       "type": "Movie",
       "title": "Don't Breathe 2",
       "runtime": 98,
@@ -1741,12 +1865,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_111",
       "type": "Movie",
       "title": "Drama, The",
       "runtime": 105,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romantic Comedy",
         "Drama"
@@ -1756,6 +1881,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_112",
       "type": "Movie",
       "title": "Dreamgirls",
       "runtime": 130,
@@ -1771,6 +1897,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_113",
       "type": "Movie",
       "title": "Dressed To Kill",
       "runtime": 104,
@@ -1786,12 +1913,13 @@
       "decade": "1980s"
     },
     {
+      "id": "m_114",
       "type": "Movie",
       "title": "Drop",
       "runtime": 96,
       "status": "Trash",
       "podcast_candidate": "No",
-      "rating": 1,
+      "rating": 1.0,
       "genres": [
         "Thriller"
       ],
@@ -1800,6 +1928,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_115",
       "type": "Movie",
       "title": "Dunkirk",
       "runtime": 107,
@@ -1816,6 +1945,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_116",
       "type": "Movie",
       "title": "End of Oak Street, The",
       "runtime": 99,
@@ -1834,6 +1964,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_117",
       "type": "Movie",
       "title": "Enemy of the State",
       "runtime": 132,
@@ -1849,22 +1980,27 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_7",
       "type": "TV Show",
       "title": "Entourage",
       "seasons": 8,
       "episodes": 96,
-      "est_hours": 72,
+      "est_hours": 72.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_118",
       "type": "Movie",
       "title": "Eternal Sunshine of the Spotless Mind",
       "runtime": 108,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Sci-Fi",
         "Romance",
@@ -1875,6 +2011,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_119",
       "type": "Movie",
       "title": "Eternity",
       "runtime": 114,
@@ -1889,12 +2026,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_120",
       "type": "Movie",
       "title": "F1",
       "runtime": 149,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Action",
         "Sports"
@@ -1904,6 +2042,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_121",
       "type": "Movie",
       "title": "Family Affair, A",
       "runtime": 114,
@@ -1918,16 +2057,21 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_8",
       "type": "TV Show",
       "title": "Family Matters",
       "seasons": 9,
       "episodes": 215,
-      "est_hours": 161.25,
+      "est_hours": 161.3,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_122",
       "type": "Movie",
       "title": "Fatale",
       "runtime": 103,
@@ -1942,12 +2086,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_123",
       "type": "Movie",
       "title": "Fences",
       "runtime": 139,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama"
       ],
@@ -1956,12 +2101,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_124",
       "type": "Movie",
       "title": "Fight Club",
       "runtime": 139,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama",
         "Thriller"
@@ -1971,12 +2117,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_125",
       "type": "Movie",
       "title": "Final Destination 1",
       "runtime": 98,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -1985,12 +2132,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_126",
       "type": "Movie",
       "title": "Final Destination 2",
       "runtime": 90,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -1999,12 +2147,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_127",
       "type": "Movie",
       "title": "Final Destination 3",
       "runtime": 93,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -2013,12 +2162,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_128",
       "type": "Movie",
       "title": "Final Destination 4",
       "runtime": 82,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -2027,12 +2177,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_129",
       "type": "Movie",
       "title": "First Purge, The",
       "runtime": 97,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror",
         "Action"
@@ -2042,6 +2193,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_130",
       "type": "Movie",
       "title": "Five Heartbeats, The",
       "runtime": 122,
@@ -2057,12 +2209,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_131",
       "type": "Movie",
       "title": "Flight",
       "runtime": 139,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama"
       ],
@@ -2071,6 +2224,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_132",
       "type": "Movie",
       "title": "Flight Risk",
       "runtime": 91,
@@ -2085,6 +2239,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_133",
       "type": "Movie",
       "title": "Force of Nature The Dry 2",
       "runtime": 112,
@@ -2099,12 +2254,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_134",
       "type": "Movie",
       "title": "Forgetting Sarah Marshall",
       "runtime": 110,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -2113,12 +2269,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_135",
       "type": "Movie",
       "title": "Forrest Gump",
       "runtime": 136,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama",
         "Romance"
@@ -2128,6 +2285,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_136",
       "type": "Movie",
       "title": "Frankenstein",
       "runtime": 152,
@@ -2143,22 +2301,27 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_9",
       "type": "TV Show",
       "title": "Fresh Prince of Bel-Air, The",
       "seasons": 6,
       "episodes": 148,
-      "est_hours": 111,
+      "est_hours": 111.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_137",
       "type": "Movie",
       "title": "Friday",
       "runtime": 88,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Comedy"
       ],
@@ -2167,6 +2330,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_138",
       "type": "Movie",
       "title": "Friend, The",
       "runtime": 120,
@@ -2181,12 +2345,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_139",
       "type": "Movie",
       "title": "Fruitvale Station",
       "runtime": 85,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Biopic"
@@ -2196,12 +2361,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_140",
       "type": "Movie",
       "title": "Game Night",
       "runtime": 100,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Comedy",
         "Action"
@@ -2211,16 +2377,21 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_10",
       "type": "TV Show",
       "title": "Game of Thrones",
       "seasons": 8,
       "episodes": 73,
       "est_hours": 54.8,
       "status": "Completed",
-      "rating": 4,
+      "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_141",
       "type": "Movie",
       "title": "Gangs Of New York",
       "runtime": 160,
@@ -2237,12 +2408,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_142",
       "type": "Movie",
       "title": "Get Him To The Greek",
       "runtime": 114,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy"
       ],
@@ -2251,12 +2423,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_143",
       "type": "Movie",
       "title": "Get Out",
       "runtime": 104,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -2266,6 +2439,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_144",
       "type": "Movie",
       "title": "Ghost 1990",
       "runtime": 126,
@@ -2282,6 +2456,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_145",
       "type": "Movie",
       "title": "Girl In the River",
       "runtime": 40,
@@ -2297,22 +2472,27 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_11",
       "type": "TV Show",
       "title": "Girlfriends",
       "seasons": 8,
       "episodes": 172,
-      "est_hours": 129,
+      "est_hours": 129.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_146",
       "type": "Movie",
       "title": "Girls Trip",
       "runtime": 122,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Comedy"
       ],
@@ -2321,12 +2501,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_147",
       "type": "Movie",
       "title": "Gone Girl",
       "runtime": 149,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Thriller",
         "Drama",
@@ -2337,6 +2518,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_148",
       "type": "Movie",
       "title": "Good Boys",
       "runtime": 89,
@@ -2351,16 +2533,21 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_12",
       "type": "TV Show",
       "title": "Good Wife, The",
       "seasons": 7,
       "episodes": 156,
-      "est_hours": 117,
+      "est_hours": 117.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_149",
       "type": "Movie",
       "title": "Good,the,Bad,And,the,Ugly,The",
       "runtime": 174,
@@ -2375,12 +2562,13 @@
       "decade": "1960s"
     },
     {
+      "id": "m_150",
       "type": "Movie",
       "title": "GoodFellas",
       "runtime": 146,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Crime",
         "Drama"
@@ -2390,12 +2578,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_151",
       "type": "Movie",
       "title": "Gothika",
       "runtime": 98,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -2405,6 +2594,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_152",
       "type": "Movie",
       "title": "Graduate 1967, The",
       "runtime": 106,
@@ -2421,6 +2611,7 @@
       "decade": "1960s"
     },
     {
+      "id": "m_153",
       "type": "Movie",
       "title": "Great Gatsby, The",
       "runtime": 142,
@@ -2436,6 +2627,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_154",
       "type": "Movie",
       "title": "Greenland",
       "runtime": 120,
@@ -2452,6 +2644,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_155",
       "type": "Movie",
       "title": "Greenland 2 Migration",
       "runtime": 98,
@@ -2467,12 +2660,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_156",
       "type": "Movie",
       "title": "Hamilton",
       "runtime": 160,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Musical",
         "Drama",
@@ -2483,6 +2677,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_157",
       "type": "Movie",
       "title": "Hamnet",
       "runtime": 126,
@@ -2497,12 +2692,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_158",
       "type": "Movie",
       "title": "Happening, The",
       "runtime": 90,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Horror",
         "Sci-Fi",
@@ -2513,12 +2709,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_159",
       "type": "Movie",
       "title": "Hateful Eight",
       "runtime": 168,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Western",
         "Mystery",
@@ -2529,12 +2726,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_164",
       "type": "Movie",
       "title": "He's Just Not That Into You",
       "runtime": 130,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -2543,6 +2741,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_160",
       "type": "Movie",
       "title": "Heart of the Beast",
       "runtime": 101,
@@ -2559,6 +2758,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_161",
       "type": "Movie",
       "title": "Heat",
       "runtime": 171,
@@ -2575,12 +2775,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_162",
       "type": "Movie",
       "title": "Her",
       "runtime": 126,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Sci-Fi",
         "Romance",
@@ -2591,6 +2792,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_163",
       "type": "Movie",
       "title": "Here 2024",
       "runtime": 104,
@@ -2605,6 +2807,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_165",
       "type": "Movie",
       "title": "Hidden Figures",
       "runtime": 127,
@@ -2621,12 +2824,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_166",
       "type": "Movie",
       "title": "Higher Learning",
       "runtime": 128,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama"
       ],
@@ -2635,12 +2839,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_167",
       "type": "Movie",
       "title": "Hitch",
       "runtime": 118,
       "status": "Trash",
       "podcast_candidate": "No",
-      "rating": 1,
+      "rating": 1.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -2649,6 +2854,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_168",
       "type": "Movie",
       "title": "Home, The",
       "runtime": 95,
@@ -2664,16 +2870,21 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_13",
       "type": "TV Show",
       "title": "Homeland",
       "seasons": 7,
       "episodes": 84,
-      "est_hours": 63,
+      "est_hours": 63.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_169",
       "type": "Movie",
       "title": "Homestead",
       "runtime": 111,
@@ -2688,6 +2899,7 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_14",
       "type": "TV Show",
       "title": "Horace and Pete",
       "seasons": 1,
@@ -2695,9 +2907,13 @@
       "est_hours": 7.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "tv_15",
       "type": "TV Show",
       "title": "House M.D.",
       "seasons": 8,
@@ -2705,15 +2921,19 @@
       "est_hours": 132.8,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_170",
       "type": "Movie",
       "title": "House of Dynamite, A",
       "runtime": 115,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Action"
       ],
@@ -2722,12 +2942,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_171",
       "type": "Movie",
       "title": "House Party",
       "runtime": 104,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Comedy"
       ],
@@ -2736,12 +2957,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_172",
       "type": "Movie",
       "title": "House Party 2",
       "runtime": 94,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Comedy"
       ],
@@ -2750,6 +2972,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_173",
       "type": "Movie",
       "title": "Housemaid,The",
       "runtime": 131,
@@ -2765,6 +2988,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_174",
       "type": "Movie",
       "title": "Hustlers",
       "runtime": 110,
@@ -2780,12 +3004,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_175",
       "type": "Movie",
       "title": "I Am Legend",
       "runtime": 100,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Sci-Fi",
         "Horror",
@@ -2796,6 +3021,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_176",
       "type": "Movie",
       "title": "I Want Your Sex",
       "runtime": 90,
@@ -2811,6 +3037,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_177",
       "type": "Movie",
       "title": "If I Had Legs I'd Kick You",
       "runtime": 113,
@@ -2825,6 +3052,7 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_16",
       "type": "TV Show",
       "title": "In Living Color",
       "seasons": 5,
@@ -2832,15 +3060,19 @@
       "est_hours": 94.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_178",
       "type": "Movie",
       "title": "Inception",
       "runtime": 148,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Sci-Fi",
         "Action",
@@ -2851,12 +3083,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_179",
       "type": "Movie",
       "title": "Inglorious Basterds",
       "runtime": 153,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "War",
         "Action",
@@ -2867,22 +3100,27 @@
       "decade": "2000s"
     },
     {
+      "id": "tv_17",
       "type": "TV Show",
       "title": "Insecure",
       "seasons": 5,
       "episodes": 44,
-      "est_hours": 33,
+      "est_hours": 33.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_180",
       "type": "Movie",
       "title": "Inside Llewyn Davis",
       "runtime": 105,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Music"
@@ -2892,12 +3130,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_181",
       "type": "Movie",
       "title": "Insomnia",
       "runtime": 118,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Thriller",
         "Mystery"
@@ -2907,12 +3146,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_182",
       "type": "Movie",
       "title": "Interstellar",
       "runtime": 169,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Sci-Fi",
         "Drama",
@@ -2923,6 +3163,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_183",
       "type": "Movie",
       "title": "Invite, The",
       "runtime": 107,
@@ -2938,6 +3179,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_184",
       "type": "Movie",
       "title": "Is God Is",
       "runtime": 100,
@@ -2953,6 +3195,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_185",
       "type": "Movie",
       "title": "Its A Wonderful Life {1946}",
       "runtime": 131,
@@ -2968,12 +3211,13 @@
       "decade": "1940s"
     },
     {
+      "id": "m_186",
       "type": "Movie",
       "title": "Jackie Brown",
       "runtime": 154,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Crime",
         "Drama",
@@ -2984,6 +3228,7 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_18",
       "type": "TV Show",
       "title": "Jamie Foxx Show",
       "seasons": 4,
@@ -2991,15 +3236,19 @@
       "est_hours": 58.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_187",
       "type": "Movie",
       "title": "John Mayer - Where The Light Is",
       "runtime": 153,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Music",
         "Documentary"
@@ -3009,6 +3258,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_188",
       "type": "Movie",
       "title": "John Wick Chapter 3",
       "runtime": 131,
@@ -3024,12 +3274,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_189",
       "type": "Movie",
       "title": "Juice",
       "runtime": 95,
       "status": "Trash",
       "podcast_candidate": "No",
-      "rating": 1,
+      "rating": 1.0,
       "genres": [
         "Crime",
         "Drama"
@@ -3039,12 +3290,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_190",
       "type": "Movie",
       "title": "Juror 2",
       "runtime": 114,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Thriller"
@@ -3054,6 +3306,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_191",
       "type": "Movie",
       "title": "Keeper",
       "runtime": 98,
@@ -3068,6 +3321,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_192",
       "type": "Movie",
       "title": "Keeper 2025",
       "runtime": 98,
@@ -3082,12 +3336,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_193",
       "type": "Movie",
       "title": "Kill Bill Vol 1",
       "runtime": 111,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Action",
         "Martial Arts"
@@ -3097,12 +3352,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_194",
       "type": "Movie",
       "title": "Kill Bill Vol 2",
       "runtime": 137,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Action",
         "Martial Arts"
@@ -3112,6 +3368,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_195",
       "type": "Movie",
       "title": "Killers of the Flower Moon",
       "runtime": 206,
@@ -3128,6 +3385,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_196",
       "type": "Movie",
       "title": "Kingdom of the Planet of the Apes",
       "runtime": 145,
@@ -3143,6 +3401,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_197",
       "type": "Movie",
       "title": "Knives Out",
       "runtime": 130,
@@ -3159,22 +3418,7 @@
       "decade": "2010s"
     },
     {
-      "type": "Movie",
-      "title": "Knives Out",
-      "runtime": 130,
-      "status": "To Watch",
-      "podcast_candidate": "No",
-      "rating": null,
-      "genres": [
-        "Mystery",
-        "Comedy",
-        "Crime"
-      ],
-      "director": "Rian Johnson",
-      "year": 2019,
-      "decade": "2010s"
-    },
-    {
+      "id": "m_199",
       "type": "Movie",
       "title": "Kong Skull Island",
       "runtime": 118,
@@ -3191,6 +3435,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_200",
       "type": "Movie",
       "title": "La La Land",
       "runtime": 128,
@@ -3207,12 +3452,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_201",
       "type": "Movie",
       "title": "Ladder 49",
       "runtime": 115,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Action"
@@ -3222,6 +3468,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_202",
       "type": "Movie",
       "title": "Last Breathe",
       "runtime": 93,
@@ -3237,6 +3484,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_203",
       "type": "Movie",
       "title": "Last of the Mohicans, The",
       "runtime": 115,
@@ -3253,6 +3501,7 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_19",
       "type": "TV Show",
       "title": "Last of Us, The",
       "seasons": 2,
@@ -3260,9 +3509,13 @@
       "est_hours": 12.8,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_204",
       "type": "Movie",
       "title": "Law Abiding Citizen",
       "runtime": 104,
@@ -3278,12 +3531,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_205",
       "type": "Movie",
       "title": "Life",
       "runtime": 104,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Comedy",
         "Drama"
@@ -3293,12 +3547,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_206",
       "type": "Movie",
       "title": "Limitless",
       "runtime": 106,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Sci-Fi",
         "Thriller"
@@ -3308,12 +3563,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_207",
       "type": "Movie",
       "title": "Lincoln",
       "runtime": 150,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama",
         "Historical",
@@ -3324,12 +3580,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_208",
       "type": "Movie",
       "title": "Lion King, The",
       "runtime": 88,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Animation",
         "Drama",
@@ -3340,6 +3597,7 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_20",
       "type": "TV Show",
       "title": "Living Single",
       "seasons": 5,
@@ -3347,15 +3605,19 @@
       "est_hours": 88.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_209",
       "type": "Movie",
       "title": "London Has Fallen",
       "runtime": 99,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Action",
         "Thriller"
@@ -3365,12 +3627,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_210",
       "type": "Movie",
       "title": "Lone Survivor",
       "runtime": 121,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Action",
         "War",
@@ -3381,6 +3644,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_211",
       "type": "Movie",
       "title": "Looper",
       "runtime": 114,
@@ -3397,6 +3661,7 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_21",
       "type": "TV Show",
       "title": "Lost",
       "seasons": 12,
@@ -3404,15 +3669,19 @@
       "est_hours": 271.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_212",
       "type": "Movie",
       "title": "Lot Like Love, A",
       "runtime": 103,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -3421,12 +3690,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_213",
       "type": "Movie",
       "title": "Love and Basketball",
       "runtime": 125,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romance",
         "Drama",
@@ -3437,12 +3707,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_214",
       "type": "Movie",
       "title": "Love Jones",
       "runtime": 109,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romance",
         "Drama"
@@ -3452,12 +3723,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_215",
       "type": "Movie",
       "title": "Low Down Dirty Shame, A",
       "runtime": 101,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Action",
         "Comedy"
@@ -3467,6 +3739,7 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_22",
       "type": "TV Show",
       "title": "Mad Men",
       "seasons": 7,
@@ -3474,25 +3747,33 @@
       "est_hours": 67.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "tv_23",
       "type": "TV Show",
       "title": "Madam Secretary",
       "seasons": 6,
       "episodes": 120,
-      "est_hours": 90,
+      "est_hours": 90.0,
       "status": "Completed",
-      "rating": 1,
+      "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_216",
       "type": "Movie",
       "title": "Magazine Dreams",
       "runtime": 124,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama"
       ],
@@ -3501,6 +3782,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_217",
       "type": "Movie",
       "title": "Magnolia",
       "runtime": 182,
@@ -3515,6 +3797,7 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_24",
       "type": "TV Show",
       "title": "Martin",
       "seasons": 5,
@@ -3522,15 +3805,19 @@
       "est_hours": 98.3,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_218",
       "type": "Movie",
       "title": "Marty Supreme",
       "runtime": 150,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama"
       ],
@@ -3539,6 +3826,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_219",
       "type": "Movie",
       "title": "Master, The",
       "runtime": 138,
@@ -3553,6 +3841,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_220",
       "type": "Movie",
       "title": "Materialists",
       "runtime": 117,
@@ -3567,6 +3856,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_221",
       "type": "Movie",
       "title": "Mean Streets",
       "runtime": 112,
@@ -3582,22 +3872,27 @@
       "decade": "1970s"
     },
     {
+      "id": "tv_25",
       "type": "TV Show",
       "title": "MeatEater",
       "seasons": 6,
       "episodes": 92,
-      "est_hours": 69,
+      "est_hours": 69.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_222",
       "type": "Movie",
       "title": "Memento",
       "runtime": 113,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Thriller",
         "Mystery"
@@ -3607,12 +3902,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_223",
       "type": "Movie",
       "title": "Menace II Society",
       "runtime": 97,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Crime",
         "Drama"
@@ -3622,6 +3918,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_224",
       "type": "Movie",
       "title": "Meteor Man",
       "runtime": 100,
@@ -3637,12 +3934,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_225",
       "type": "Movie",
       "title": "Michael",
       "runtime": 105,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Fantasy",
         "Comedy"
@@ -3652,12 +3950,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_226",
       "type": "Movie",
       "title": "Midsommar",
       "runtime": 147,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror",
         "Folk Horror"
@@ -3667,6 +3966,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_227",
       "type": "Movie",
       "title": "Miss Congeniality",
       "runtime": 110,
@@ -3684,12 +3984,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_228",
       "type": "Movie",
       "title": "Moonlight",
       "runtime": 111,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama"
       ],
@@ -3698,12 +3999,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_229",
       "type": "Movie",
       "title": "Mortal Kombat",
       "runtime": 97,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Action",
         "Fantasy"
@@ -3713,12 +4015,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_230",
       "type": "Movie",
       "title": "Mortal Kombat 2",
       "runtime": 116,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Action",
         "Fantasy"
@@ -3728,12 +4031,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_231",
       "type": "Movie",
       "title": "Mortal Kombat Annihilation",
       "runtime": 87,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Action",
         "Fantasy"
@@ -3743,6 +4047,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_232",
       "type": "Movie",
       "title": "Most Violent Year, A",
       "runtime": 125,
@@ -3758,6 +4063,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_233",
       "type": "Movie",
       "title": "Most Wanted Man, A",
       "runtime": 122,
@@ -3773,6 +4079,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_234",
       "type": "Movie",
       "title": "Mr. & Mrs. Smith",
       "runtime": 95,
@@ -3789,12 +4096,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_235",
       "type": "Movie",
       "title": "Mrs. Doubtfire",
       "runtime": 125,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy",
         "Drama",
@@ -3805,6 +4113,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_236",
       "type": "Movie",
       "title": "Mulholland Drive",
       "runtime": 147,
@@ -3821,6 +4130,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_237",
       "type": "Movie",
       "title": "Never Let Go",
       "runtime": 102,
@@ -3836,12 +4146,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_238",
       "type": "Movie",
       "title": "New Edition Story Part 1",
       "runtime": 81,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Biopic",
@@ -3852,12 +4163,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_239",
       "type": "Movie",
       "title": "New Edition Story Part 2",
       "runtime": 79,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Biopic",
@@ -3868,12 +4180,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_240",
       "type": "Movie",
       "title": "New Edition Story Part 3",
       "runtime": 72,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Biopic",
@@ -3884,22 +4197,27 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_26",
       "type": "TV Show",
       "title": "New Girl",
       "seasons": 7,
       "episodes": 146,
       "est_hours": 109.5,
       "status": "Completed",
-      "rating": 4,
+      "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_241",
       "type": "Movie",
       "title": "Next Friday",
       "runtime": 98,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy"
       ],
@@ -3908,12 +4226,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_242",
       "type": "Movie",
       "title": "Nick & Norah's Inifitite Playlist",
       "runtime": 90,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -3922,12 +4241,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_243",
       "type": "Movie",
       "title": "No Country For Old Men",
       "runtime": 122,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Crime",
         "Thriller",
@@ -3938,12 +4258,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_244",
       "type": "Movie",
       "title": "No Strings Attached",
       "runtime": 108,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -3952,12 +4273,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_245",
       "type": "Movie",
       "title": "Not Easily Broken",
       "runtime": 100,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Romance"
@@ -3967,12 +4289,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_246",
       "type": "Movie",
       "title": "Notebook, The",
       "runtime": 114,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romance",
         "Drama"
@@ -3982,12 +4305,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_247",
       "type": "Movie",
       "title": "Now You See Me",
       "runtime": 125,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Crime",
         "Thriller"
@@ -3997,6 +4321,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_248",
       "type": "Movie",
       "title": "Nuremberg",
       "runtime": 149,
@@ -4012,6 +4337,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_249",
       "type": "Movie",
       "title": "Nutty Professor, The",
       "runtime": 95,
@@ -4026,12 +4352,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_250",
       "type": "Movie",
       "title": "Obsession",
       "runtime": 109,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror",
         "Supernatural"
@@ -4041,6 +4368,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_251",
       "type": "Movie",
       "title": "Oceans 8",
       "runtime": 110,
@@ -4057,12 +4385,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_252",
       "type": "Movie",
       "title": "Odyssey",
       "runtime": 173,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Action",
         "Adventure",
@@ -4073,6 +4402,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_253",
       "type": "Movie",
       "title": "Oh Hi",
       "runtime": 95,
@@ -4087,12 +4417,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_254",
       "type": "Movie",
       "title": "Olympus Has Fallen",
       "runtime": 119,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Action",
         "Thriller"
@@ -4102,6 +4433,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_255",
       "type": "Movie",
       "title": "Once Upon A Time in Hollywood",
       "runtime": 162,
@@ -4117,12 +4449,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_256",
       "type": "Movie",
       "title": "One Battle After Another",
       "runtime": 162,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama"
       ],
@@ -4131,6 +4464,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_257",
       "type": "Movie",
       "title": "One Flew Over The Cuckoo's Nest",
       "runtime": 134,
@@ -4145,6 +4479,7 @@
       "decade": "1970s"
     },
     {
+      "id": "m_258",
       "type": "Movie",
       "title": "One Night Only",
       "runtime": 102,
@@ -4162,6 +4497,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_259",
       "type": "Movie",
       "title": "One of Them Days",
       "runtime": 97,
@@ -4176,22 +4512,27 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_27",
       "type": "TV Show",
       "title": "One on One",
       "seasons": 5,
       "episodes": 113,
-      "est_hours": 84.75,
+      "est_hours": 84.8,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_260",
       "type": "Movie",
       "title": "Oppenheimer",
       "runtime": 180,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Historical",
@@ -4202,6 +4543,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_261",
       "type": "Movie",
       "title": "Opus",
       "runtime": 104,
@@ -4217,12 +4559,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_262",
       "type": "Movie",
       "title": "Order, The",
       "runtime": 116,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Crime",
         "Thriller"
@@ -4232,6 +4575,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_263",
       "type": "Movie",
       "title": "Out of Sight",
       "runtime": 123,
@@ -4249,12 +4593,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_264",
       "type": "Movie",
       "title": "Out Of The Furnace",
       "runtime": 116,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Crime",
         "Drama",
@@ -4265,6 +4610,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_265",
       "type": "Movie",
       "title": "Over Your Dead Body",
       "runtime": 94,
@@ -4279,6 +4625,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_266",
       "type": "Movie",
       "title": "Parasite",
       "runtime": 132,
@@ -4295,6 +4642,7 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_28",
       "type": "TV Show",
       "title": "Parent Hood",
       "seasons": 5,
@@ -4302,15 +4650,19 @@
       "est_hours": 67.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_267",
       "type": "Movie",
       "title": "Past Lives 2023",
       "runtime": 106,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Romance",
         "Drama"
@@ -4320,12 +4672,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_268",
       "type": "Movie",
       "title": "Patrice O'Neal Killing Is Easy",
       "runtime": 91,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Comedy",
         "Documentary"
@@ -4335,6 +4688,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_269",
       "type": "Movie",
       "title": "Peacemaker 1997",
       "runtime": 124,
@@ -4350,6 +4704,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_270",
       "type": "Movie",
       "title": "Perks Of Being A Wallflower, The",
       "runtime": 103,
@@ -4365,6 +4720,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_271",
       "type": "Movie",
       "title": "Photograph, The",
       "runtime": 106,
@@ -4380,6 +4736,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_272",
       "type": "Movie",
       "title": "Pianist, The",
       "runtime": 149,
@@ -4396,6 +4753,7 @@
       "decade": "2000s"
     },
     {
+      "id": "tv_29",
       "type": "TV Show",
       "title": "Pitt, The",
       "seasons": 2,
@@ -4403,9 +4761,13 @@
       "est_hours": 22.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_273",
       "type": "Movie",
       "title": "Place Beyond The Pines, The",
       "runtime": 140,
@@ -4421,12 +4783,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_274",
       "type": "Movie",
       "title": "Poetic Justice",
       "runtime": 109,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romance",
         "Drama"
@@ -4436,16 +4799,21 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_30",
       "type": "TV Show",
       "title": "Pokemon",
       "seasons": 2,
       "episodes": 116,
-      "est_hours": 87,
+      "est_hours": 87.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "tv_31",
       "type": "TV Show",
       "title": "Power Rangers",
       "seasons": 30,
@@ -4453,15 +4821,19 @@
       "est_hours": 729.8,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_275",
       "type": "Movie",
       "title": "Preacher's Wife, The",
       "runtime": 124,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Comedy",
         "Drama",
@@ -4472,12 +4844,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_276",
       "type": "Movie",
       "title": "Prestige, The",
       "runtime": 131,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama",
         "Mystery",
@@ -4488,6 +4861,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_277",
       "type": "Movie",
       "title": "Presumed Innocent 1990",
       "runtime": 127,
@@ -4503,6 +4877,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_278",
       "type": "Movie",
       "title": "Primal Fear",
       "runtime": 131,
@@ -4518,6 +4893,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_279",
       "type": "Movie",
       "title": "Primetime",
       "runtime": 109,
@@ -4534,12 +4910,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_280",
       "type": "Movie",
       "title": "Prisoners",
       "runtime": 153,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Thriller",
         "Crime",
@@ -4550,12 +4927,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_281",
       "type": "Movie",
       "title": "Project Hail Mary",
       "runtime": 156,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Sci-Fi",
         "Adventure",
@@ -4567,12 +4945,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_282",
       "type": "Movie",
       "title": "Pulp Fiction",
       "runtime": 148,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Crime",
         "Drama"
@@ -4582,12 +4961,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_283",
       "type": "Movie",
       "title": "Purple Rain",
       "runtime": 107,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Music"
@@ -4597,12 +4977,13 @@
       "decade": "1980s"
     },
     {
+      "id": "m_284",
       "type": "Movie",
       "title": "Raging Bull",
       "runtime": 129,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama",
         "Sports",
@@ -4613,6 +4994,7 @@
       "decade": "1980s"
     },
     {
+      "id": "m_285",
       "type": "Movie",
       "title": "Real Pain, A",
       "runtime": 90,
@@ -4628,6 +5010,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_286",
       "type": "Movie",
       "title": "Rear Window",
       "runtime": 114,
@@ -4643,6 +5026,7 @@
       "decade": "1950s"
     },
     {
+      "id": "m_287",
       "type": "Movie",
       "title": "Reminders of Him",
       "runtime": 115,
@@ -4658,6 +5042,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_288",
       "type": "Movie",
       "title": "Rental 2020, The",
       "runtime": 88,
@@ -4673,6 +5058,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_289",
       "type": "Movie",
       "title": "Requiem for a Dream",
       "runtime": 102,
@@ -4688,12 +5074,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_290",
       "type": "Movie",
       "title": "Reservoir Dogs",
       "runtime": 99,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Crime",
         "Drama",
@@ -4704,6 +5091,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_291",
       "type": "Movie",
       "title": "Resident Evil 2026",
       "runtime": 94,
@@ -4719,22 +5107,24 @@
       "decade": "2020s"
     },
     {
+      "id": "m_292",
       "type": "Movie",
       "title": "Revenant",
       "runtime": 156,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Adventure",
         "Drama",
         "Western"
       ],
-      "director": "Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu",
+      "director": "Alejandro Gonz lez I¤ rritu",
       "year": 2015,
       "decade": "2010s"
     },
     {
+      "id": "m_293",
       "type": "Movie",
       "title": "Revolutionary Road",
       "runtime": 119,
@@ -4750,12 +5140,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_294",
       "type": "Movie",
       "title": "Rise Of The Planet Of The Apes",
       "runtime": 105,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Sci-Fi",
         "Action"
@@ -4765,12 +5156,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_295",
       "type": "Movie",
       "title": "Robin Hood Men in Tights",
       "runtime": 104,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy",
         "Adventure"
@@ -4780,12 +5172,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_296",
       "type": "Movie",
       "title": "Rocketman",
       "runtime": 120,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Biopic",
@@ -4796,12 +5189,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_297",
       "type": "Movie",
       "title": "Rounders",
       "runtime": 121,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama",
         "Crime"
@@ -4811,6 +5205,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_298",
       "type": "Movie",
       "title": "Safe House",
       "runtime": 115,
@@ -4826,12 +5221,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_299",
       "type": "Movie",
       "title": "Sandlot",
       "runtime": 101,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy",
         "Drama",
@@ -4843,6 +5239,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_300",
       "type": "Movie",
       "title": "Saturday Night Fever",
       "runtime": 118,
@@ -4858,6 +5255,7 @@
       "decade": "1970s"
     },
     {
+      "id": "tv_32",
       "type": "TV Show",
       "title": "Saved by the Bell",
       "seasons": 4,
@@ -4865,15 +5263,19 @@
       "est_hours": 65.3,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_301",
       "type": "Movie",
       "title": "Saw 1 [2004]",
       "runtime": 103,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -4882,12 +5284,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_302",
       "type": "Movie",
       "title": "Saw 2 [2005]",
       "runtime": 92,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -4896,12 +5299,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_303",
       "type": "Movie",
       "title": "Saw 3 [2006]",
       "runtime": 121,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -4910,12 +5314,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_304",
       "type": "Movie",
       "title": "Saw 4 [2007]",
       "runtime": 96,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -4924,12 +5329,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_305",
       "type": "Movie",
       "title": "Saw 5 [2008]",
       "runtime": 95,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -4938,12 +5344,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_306",
       "type": "Movie",
       "title": "Saw 6 [2009]",
       "runtime": 92,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -4952,12 +5359,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_307",
       "type": "Movie",
       "title": "Saw 7 [2010]",
       "runtime": 90,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror"
       ],
@@ -4966,6 +5374,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_308",
       "type": "Movie",
       "title": "School Daze",
       "runtime": 121,
@@ -4982,12 +5391,13 @@
       "decade": "1980s"
     },
     {
+      "id": "m_309",
       "type": "Movie",
       "title": "Se7en",
       "runtime": 127,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Crime",
         "Thriller",
@@ -4998,12 +5408,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_310",
       "type": "Movie",
       "title": "Sean Diddy Combs The Reckoning-1",
       "runtime": 59,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Documentary"
       ],
@@ -5012,12 +5423,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_311",
       "type": "Movie",
       "title": "Sean Diddy Combs The Reckoning-2",
       "runtime": 58,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Documentary"
       ],
@@ -5026,12 +5438,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_312",
       "type": "Movie",
       "title": "Sean Diddy Combs The Reckoning-3",
       "runtime": 53,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Documentary"
       ],
@@ -5040,12 +5453,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_313",
       "type": "Movie",
       "title": "Sean Diddy Combs The Reckoning-4",
       "runtime": 66,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Documentary"
       ],
@@ -5054,16 +5468,21 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_33",
       "type": "TV Show",
       "title": "Seinfeld",
       "seasons": 9,
       "episodes": 180,
-      "est_hours": 135,
+      "est_hours": 135.0,
       "status": "Completed",
-      "rating": 4.5,
+      "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_314",
       "type": "Movie",
       "title": "Send Help",
       "runtime": 113,
@@ -5078,6 +5497,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_315",
       "type": "Movie",
       "title": "Sentimental Value",
       "runtime": 133,
@@ -5092,12 +5512,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_316",
       "type": "Movie",
       "title": "Set It Off",
       "runtime": 124,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Crime",
         "Action",
@@ -5108,12 +5529,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_317",
       "type": "Movie",
       "title": "Seven Pounds",
       "runtime": 123,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama"
       ],
@@ -5122,12 +5544,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_318",
       "type": "Movie",
       "title": "Shawshank Redemption, The",
       "runtime": 136,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama"
       ],
@@ -5136,16 +5559,21 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_34",
       "type": "TV Show",
       "title": "Shield, The",
       "seasons": 7,
       "episodes": 88,
-      "est_hours": 66,
+      "est_hours": 66.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_319",
       "type": "Movie",
       "title": "Shutter Island",
       "runtime": 138,
@@ -5161,6 +5589,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_320",
       "type": "Movie",
       "title": "Silence Of The Lambs, The",
       "runtime": 119,
@@ -5177,12 +5606,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_321",
       "type": "Movie",
       "title": "Silver Linings Playbook",
       "runtime": 122,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Romantic Comedy",
         "Drama"
@@ -5192,6 +5622,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_322",
       "type": "Movie",
       "title": "Sinners",
       "runtime": 138,
@@ -5207,6 +5638,7 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_35",
       "type": "TV Show",
       "title": "Six Feet Under",
       "seasons": 5,
@@ -5214,15 +5646,19 @@
       "est_hours": 47.3,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_323",
       "type": "Movie",
       "title": "Sixth Sense, The",
       "runtime": 107,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Thriller",
         "Mystery",
@@ -5233,12 +5669,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_324",
       "type": "Movie",
       "title": "Skyfall",
       "runtime": 143,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Action",
         "Thriller",
@@ -5249,6 +5686,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_325",
       "type": "Movie",
       "title": "Sleepless",
       "runtime": 95,
@@ -5265,6 +5703,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_326",
       "type": "Movie",
       "title": "Sleepy Hollow",
       "runtime": 105,
@@ -5280,6 +5719,7 @@
       "decade": "1990s"
     },
     {
+      "id": "tv_36",
       "type": "TV Show",
       "title": "Smart Guy",
       "seasons": 3,
@@ -5287,9 +5727,13 @@
       "est_hours": 38.3,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_327",
       "type": "Movie",
       "title": "Soldier's Story, A",
       "runtime": 101,
@@ -5306,6 +5750,7 @@
       "decade": "1980s"
     },
     {
+      "id": "m_328",
       "type": "Movie",
       "title": "Someone Like You",
       "runtime": 126,
@@ -5320,6 +5765,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_329",
       "type": "Movie",
       "title": "Song Sung Blue",
       "runtime": 132,
@@ -5334,6 +5780,7 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_37",
       "type": "TV Show",
       "title": "Soul Food",
       "seasons": 4,
@@ -5341,9 +5788,13 @@
       "est_hours": 55.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_330",
       "type": "Movie",
       "title": "Speak No Evil",
       "runtime": 98,
@@ -5359,6 +5810,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_331",
       "type": "Movie",
       "title": "Split",
       "runtime": 117,
@@ -5374,6 +5826,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_332",
       "type": "Movie",
       "title": "Splitsville",
       "runtime": 105,
@@ -5388,12 +5841,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_333",
       "type": "Movie",
       "title": "Star is Born, A",
       "runtime": 136,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Music",
@@ -5404,6 +5858,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_334",
       "type": "Movie",
       "title": "Star Wars Episode I The Phantom Menace",
       "runtime": 136,
@@ -5420,6 +5875,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_335",
       "type": "Movie",
       "title": "Star Wars Episode II Attack Of The Clones",
       "runtime": 142,
@@ -5436,6 +5892,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_336",
       "type": "Movie",
       "title": "Star Wars Episode III Revenge of the Sith",
       "runtime": 140,
@@ -5452,6 +5909,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_337",
       "type": "Movie",
       "title": "Star Wars Episode IV A New Hope",
       "runtime": 125,
@@ -5468,6 +5926,7 @@
       "decade": "1970s"
     },
     {
+      "id": "m_338",
       "type": "Movie",
       "title": "Star Wars Episode V The Empire Strikes Back",
       "runtime": 127,
@@ -5484,6 +5943,7 @@
       "decade": "1980s"
     },
     {
+      "id": "m_339",
       "type": "Movie",
       "title": "Star Wars Episode VI Return Of The Jedi",
       "runtime": 135,
@@ -5500,12 +5960,13 @@
       "decade": "1980s"
     },
     {
+      "id": "m_340",
       "type": "Movie",
       "title": "State Property",
       "runtime": 88,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Crime",
         "Drama"
@@ -5515,12 +5976,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_341",
       "type": "Movie",
       "title": "State Property 2",
       "runtime": 95,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Crime",
         "Drama"
@@ -5530,6 +5992,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_342",
       "type": "Movie",
       "title": "Step Brothers",
       "runtime": 98,
@@ -5544,6 +6007,7 @@
       "decade": "2000s"
     },
     {
+      "id": "tv_38",
       "type": "TV Show",
       "title": "Steve Harvey Show",
       "seasons": 6,
@@ -5551,15 +6015,19 @@
       "est_hours": 91.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_343",
       "type": "Movie",
       "title": "Still Alice",
       "runtime": 102,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama"
       ],
@@ -5568,12 +6036,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_344",
       "type": "Movie",
       "title": "Straight Outta Compton",
       "runtime": 167,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Biopic",
@@ -5584,12 +6053,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_345",
       "type": "Movie",
       "title": "Stranger Than Fiction",
       "runtime": 113,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Comedy",
         "Drama",
@@ -5600,12 +6070,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_346",
       "type": "Movie",
       "title": "Strangers Chapter 2, The",
       "runtime": 98,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -5615,12 +6086,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_347",
       "type": "Movie",
       "title": "Strangers Chapter 3, The",
       "runtime": 91,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -5630,12 +6102,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_348",
       "type": "Movie",
       "title": "Strangers Prey At Night, The",
       "runtime": 86,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -5645,12 +6118,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_349",
       "type": "Movie",
       "title": "Strangers, The",
       "runtime": 89,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -5660,6 +6134,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_350",
       "type": "Movie",
       "title": "Street Fighter",
       "runtime": 119,
@@ -5675,6 +6150,7 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_39",
       "type": "TV Show",
       "title": "Suits",
       "seasons": 9,
@@ -5682,9 +6158,13 @@
       "est_hours": 100.5,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_351",
       "type": "Movie",
       "title": "Sully",
       "runtime": 96,
@@ -5700,6 +6180,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_352",
       "type": "Movie",
       "title": "Sunny Dancer",
       "runtime": 106,
@@ -5715,12 +6196,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_353",
       "type": "Movie",
       "title": "Superbad",
       "runtime": 113,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy"
       ],
@@ -5729,6 +6211,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_354",
       "type": "Movie",
       "title": "Take Me Home Tonight",
       "runtime": 97,
@@ -5744,12 +6227,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_355",
       "type": "Movie",
       "title": "Taken",
       "runtime": 93,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Action",
         "Thriller"
@@ -5759,6 +6243,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_356",
       "type": "Movie",
       "title": "Takers",
       "runtime": 107,
@@ -5775,12 +6260,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_357",
       "type": "Movie",
       "title": "Tales From the Hood",
       "runtime": 98,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror",
         "Comedy"
@@ -5790,6 +6276,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_358",
       "type": "Movie",
       "title": "Taxi Driver",
       "runtime": 114,
@@ -5806,12 +6293,13 @@
       "decade": "1970s"
     },
     {
+      "id": "m_359",
       "type": "Movie",
       "title": "Temptation Confessions Of A Marriage Counselor",
       "runtime": 111,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama",
         "Thriller"
@@ -5821,6 +6309,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_360",
       "type": "Movie",
       "title": "Tenet",
       "runtime": 150,
@@ -5837,6 +6326,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_361",
       "type": "Movie",
       "title": "Terrifier 3",
       "runtime": 125,
@@ -5852,12 +6342,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_362",
       "type": "Movie",
       "title": "That Awkward Moment",
       "runtime": 95,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -5866,12 +6357,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_363",
       "type": "Movie",
       "title": "The American Revolution (2025) - Episode 1",
       "runtime": 113,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Documentary",
         "Historical"
@@ -5881,12 +6373,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_364",
       "type": "Movie",
       "title": "The American Revolution (2025) - Episode 2",
       "runtime": 121,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Documentary",
         "Historical"
@@ -5896,12 +6389,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_365",
       "type": "Movie",
       "title": "The American Revolution (2025) - Episode 3",
       "runtime": 112,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Documentary",
         "Historical"
@@ -5911,12 +6405,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_366",
       "type": "Movie",
       "title": "The American Revolution (2025) - Episode 4",
       "runtime": 113,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Documentary",
         "Historical"
@@ -5926,12 +6421,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_367",
       "type": "Movie",
       "title": "The American Revolution (2025) - Episode 5",
       "runtime": 111,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Documentary",
         "Historical"
@@ -5941,12 +6437,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_368",
       "type": "Movie",
       "title": "The American Revolution (2025) - Episode 6",
       "runtime": 128,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Documentary",
         "Historical"
@@ -5956,12 +6453,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_369",
       "type": "Movie",
       "title": "Theory of Everything, The",
       "runtime": 123,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Biopic",
@@ -5972,12 +6470,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_370",
       "type": "Movie",
       "title": "There Will Be Blood",
       "runtime": 158,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Drama"
       ],
@@ -5986,12 +6485,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_371",
       "type": "Movie",
       "title": "They Will Kill You",
       "runtime": 94,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Action",
         "Comedy",
@@ -6002,12 +6502,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_372",
       "type": "Movie",
       "title": "Think Like A Man",
       "runtime": 122,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -6016,12 +6517,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_373",
       "type": "Movie",
       "title": "This Is 40",
       "runtime": 137,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Comedy"
       ],
@@ -6030,12 +6532,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_374",
       "type": "Movie",
       "title": "Titantic",
       "runtime": 195,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romance",
         "Drama",
@@ -6046,6 +6549,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_375",
       "type": "Movie",
       "title": "Together",
       "runtime": 102,
@@ -6060,6 +6564,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_376",
       "type": "Movie",
       "title": "Tony",
       "runtime": 106,
@@ -6076,22 +6581,7 @@
       "decade": "2020s"
     },
     {
-      "type": "Movie",
-      "title": "Tony",
-      "runtime": 106,
-      "status": "Watched",
-      "podcast_candidate": "No",
-      "rating": 3.5,
-      "genres": [
-        "Biography",
-        "Comedy",
-        "Drama"
-      ],
-      "director": "Matt Johnson",
-      "year": 2026,
-      "decade": "2020s"
-    },
-    {
+      "id": "m_378",
       "type": "Movie",
       "title": "Traffik",
       "runtime": 97,
@@ -6106,6 +6596,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_379",
       "type": "Movie",
       "title": "Train Dreams",
       "runtime": 104,
@@ -6120,12 +6611,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_380",
       "type": "Movie",
       "title": "Trap 2024",
       "runtime": 105,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -6135,6 +6627,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_381",
       "type": "Movie",
       "title": "Tree of Life, The",
       "runtime": 139,
@@ -6149,6 +6642,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_382",
       "type": "Movie",
       "title": "Trust 2025",
       "runtime": 86,
@@ -6163,6 +6657,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_383",
       "type": "Movie",
       "title": "Two Lovers",
       "runtime": 110,
@@ -6178,6 +6673,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_384",
       "type": "Movie",
       "title": "Uncut Gems",
       "runtime": 135,
@@ -6194,12 +6690,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_385",
       "type": "Movie",
       "title": "Undercover Brother",
       "runtime": 86,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Action",
         "Comedy"
@@ -6209,12 +6706,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_386",
       "type": "Movie",
       "title": "Undertone",
       "runtime": 94,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 2,
+      "rating": 2.0,
       "genres": [
         "Drama"
       ],
@@ -6223,12 +6721,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_387",
       "type": "Movie",
       "title": "Unfaithful",
       "runtime": 124,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Romance",
         "Thriller",
@@ -6239,6 +6738,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_388",
       "type": "Movie",
       "title": "Union 2024, The",
       "runtime": 109,
@@ -6254,6 +6754,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_389",
       "type": "Movie",
       "title": "Until Dawn",
       "runtime": 103,
@@ -6268,20 +6769,7 @@
       "decade": "2020s"
     },
     {
-      "type": "Movie",
-      "title": "Until Dawn 2025",
-      "runtime": 103,
-      "status": "To Watch",
-      "podcast_candidate": "No",
-      "rating": null,
-      "genres": [
-        "Horror"
-      ],
-      "director": "David F. Sandberg",
-      "year": 2025,
-      "decade": "2020s"
-    },
-    {
+      "id": "m_391",
       "type": "Movie",
       "title": "Uprising The",
       "runtime": 126,
@@ -6298,12 +6786,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_392",
       "type": "Movie",
       "title": "Us",
       "runtime": 117,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -6313,12 +6802,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_393",
       "type": "Movie",
       "title": "Usual Suspects, The",
       "runtime": 106,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Crime",
         "Mystery",
@@ -6329,12 +6819,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_394",
       "type": "Movie",
       "title": "Valentines Day",
       "runtime": 124,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Romantic Comedy"
       ],
@@ -6343,6 +6834,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_395",
       "type": "Movie",
       "title": "Verity",
       "runtime": 117,
@@ -6359,12 +6851,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_396",
       "type": "Movie",
       "title": "War Of The Worlds",
       "runtime": 112,
       "status": "Watched",
       "podcast_candidate": "No",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Sci-Fi",
         "Action"
@@ -6374,6 +6867,7 @@
       "decade": "2000s"
     },
     {
+      "id": "m_397",
       "type": "Movie",
       "title": "Warfare",
       "runtime": 96,
@@ -6389,6 +6883,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_398",
       "type": "Movie",
       "title": "Waves",
       "runtime": 136,
@@ -6403,6 +6898,7 @@
       "decade": "2010s"
     },
     {
+      "id": "tv_40",
       "type": "TV Show",
       "title": "Wayans Bros",
       "seasons": 5,
@@ -6410,9 +6906,13 @@
       "est_hours": 75.8,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_399",
       "type": "Movie",
       "title": "We Bury The Dead",
       "runtime": 95,
@@ -6427,6 +6927,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_400",
       "type": "Movie",
       "title": "We Live In Time",
       "runtime": 108,
@@ -6442,12 +6943,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_401",
       "type": "Movie",
       "title": "Weapons",
       "runtime": 129,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Drama",
         "Crime"
@@ -6457,6 +6959,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_402",
       "type": "Movie",
       "title": "Wedding Banquet, The",
       "runtime": 104,
@@ -6473,6 +6976,7 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_41",
       "type": "TV Show",
       "title": "West Wing",
       "seasons": 7,
@@ -6480,9 +6984,13 @@
       "est_hours": 116.3,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_403",
       "type": "Movie",
       "title": "What If (2013)",
       "runtime": 99,
@@ -6497,12 +7005,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_404",
       "type": "Movie",
       "title": "What's Love Got To Do With It",
       "runtime": 118,
       "status": "Favorite",
       "podcast_candidate": "Yes",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Drama",
         "Biopic",
@@ -6513,6 +7022,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_405",
       "type": "Movie",
       "title": "When Harry Met Sally",
       "runtime": 95,
@@ -6527,6 +7037,7 @@
       "decade": "1980s"
     },
     {
+      "id": "m_406",
       "type": "Movie",
       "title": "Whiplash",
       "runtime": 102,
@@ -6542,6 +7053,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_407",
       "type": "Movie",
       "title": "Whistle",
       "runtime": 100,
@@ -6556,12 +7068,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_408",
       "type": "Movie",
       "title": "White Men Can't Jump",
       "runtime": 117,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy",
         "Sports"
@@ -6571,12 +7084,13 @@
       "decade": "1990s"
     },
     {
+      "id": "m_409",
       "type": "Movie",
       "title": "Why Did I Get Married 1",
       "runtime": 118,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 4,
+      "rating": 4.0,
       "genres": [
         "Comedy",
         "Drama",
@@ -6587,12 +7101,13 @@
       "decade": "2000s"
     },
     {
+      "id": "m_410",
       "type": "Movie",
       "title": "Why Did I Get Married 2",
       "runtime": 121,
       "status": "Watched",
       "podcast_candidate": "Yes",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Comedy",
         "Drama",
@@ -6603,6 +7118,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_411",
       "type": "Movie",
       "title": "Widows",
       "runtime": 130,
@@ -6619,6 +7135,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_412",
       "type": "Movie",
       "title": "Wife Stalker",
       "runtime": 87,
@@ -6633,22 +7150,27 @@
       "decade": "2020s"
     },
     {
+      "id": "tv_42",
       "type": "TV Show",
       "title": "Wire, The",
       "seasons": 5,
       "episodes": 60,
-      "est_hours": 45,
+      "est_hours": 45.0,
       "status": "Completed",
       "rating": null,
+      "genres": [
+        "TV Series"
+      ],
       "notes": ""
     },
     {
+      "id": "m_413",
       "type": "Movie",
       "title": "Wiz 2015, The",
       "runtime": 111,
       "status": "Favorite",
       "podcast_candidate": "No",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Musical",
         "Fantasy"
@@ -6658,6 +7180,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_414",
       "type": "Movie",
       "title": "Wolf Of Wall Street",
       "runtime": 180,
@@ -6674,12 +7197,13 @@
       "decade": "2010s"
     },
     {
+      "id": "m_415",
       "type": "Movie",
       "title": "Wood, The",
       "runtime": 107,
       "status": "Favorite",
       "podcast_candidate": "Already Done",
-      "rating": 5,
+      "rating": 5.0,
       "genres": [
         "Comedy",
         "Drama"
@@ -6689,6 +7213,7 @@
       "decade": "1990s"
     },
     {
+      "id": "m_416",
       "type": "Movie",
       "title": "Working Man, A",
       "runtime": 116,
@@ -6703,6 +7228,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_417",
       "type": "Movie",
       "title": "Worst Person in the World, The",
       "runtime": 128,
@@ -6719,6 +7245,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_418",
       "type": "Movie",
       "title": "Wuthering Heights",
       "runtime": 136,
@@ -6734,6 +7261,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_419",
       "type": "Movie",
       "title": "You Can See Everything",
       "runtime": 174,
@@ -6748,12 +7276,13 @@
       "decade": "2020s"
     },
     {
+      "id": "m_421",
       "type": "Movie",
       "title": "You're Next",
       "runtime": 94,
       "status": "Watched",
       "podcast_candidate": "Already Done",
-      "rating": 3,
+      "rating": 3.0,
       "genres": [
         "Horror",
         "Thriller"
@@ -6763,6 +7292,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_420",
       "type": "Movie",
       "title": "You, Me and Tuscany",
       "runtime": 105,
@@ -6777,6 +7307,7 @@
       "decade": "2020s"
     },
     {
+      "id": "m_422",
       "type": "Movie",
       "title": "Zero Dark Thirty",
       "runtime": 157,
@@ -6793,6 +7324,7 @@
       "decade": "2010s"
     },
     {
+      "id": "m_423",
       "type": "Movie",
       "title": "Zodiac",
       "runtime": 163,
