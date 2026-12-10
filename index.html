@@ -255,6 +255,7 @@
     }
     .card.accent-favorite { border-left: 3px solid var(--purple); }
     .card.accent-towatch { border-left: 3px solid var(--gold); }
+    .card.accent-watching { border-left: 3px solid var(--green); }
 
     .card-header {
       display: flex;
@@ -278,6 +279,7 @@
     }
     .tag.type-movie { background: #1e3a8a; color: #bfdbfe; }
     .tag.type-tv { background: #065f46; color: #a7f3d0; }
+    .tag.status-watching { background: rgba(16, 185, 129, 0.22); color: #6ee7b7; }
     .tag.status-towatch { background: #78350f; color: #fde68a; }
     .tag.status-favorite { background: #4c1d95; color: #ddd6fe; }
     .tag.status-trash { background: #7f1d1d; color: #fecaca; }
@@ -336,11 +338,13 @@
 </head>
 <body>
   <nav class="top-nav">
-    <a class="nav-brand" href="https://personalwebsite-cyan-eta.vercel.app">Darius Vault</a>
+    <a class="nav-brand" href="/">Darius Vault</a>
     <div class="nav-links">
-      <a href="https://personalwebsite-cyan-eta.vercel.app">Home</a>
-      <a href="https://bookcollectionproject.vercel.app">Books</a>
-      <a class="active" href="https://movietvproject.vercel.app">Media</a>
+      <a href="/">Home</a>
+      <a href="/books">Books</a>
+      <a class="active" href="/media">Media</a>
+      <a href="https://substack.com/@dsallupinyaarea?utm_source=share&utm_medium=android&r=7nic6" target="_blank" rel="noopener">Substack</a>
+      <a href="https://youtube.com/@outthetrunkpod?si=TfHYCWmU1QCwSkRn" target="_blank" rel="noopener">Out The Trunk Pod</a>
     </div>
   </nav>
 
@@ -415,6 +419,7 @@
 
   <div class="pills">
     <button class="pill active" data-preset="all">All (<span id="c-all">0</span>)</button>
+    <button class="pill" data-preset="watching">Watching (<span id="c-watching">0</span>)</button>
     <button class="pill" data-preset="movies">Movies (<span id="c-movies">0</span>)</button>
     <button class="pill" data-preset="tv">TV Shows (<span id="c-tv">0</span>)</button>
     <button class="pill" data-preset="towatch">To Watch (<span id="c-towatch">0</span>)</button>
@@ -446,6 +451,7 @@
   <script>
     const STORAGE_KEY = "darius_media_vault_v1";
     const QUEUE_KEY = "darius_tonight_queue_v1";
+    const DEFAULT_WATCHING_TV = ["big bang theory"];
 
     let allItems = [];
     let queueIds = JSON.parse(localStorage.getItem(QUEUE_KEY) || "[]");
@@ -453,11 +459,15 @@
     let hideAnimation = false;
     let catalogUpdatedAt = "";
 
-    function ensureIds(items) {
-      return items.map((it, idx) => ({
-        ...it,
-        id: it.id || `${it.type === "TV Show" ? "tv" : "m"}_${idx}_${String(it.title).slice(0, 12)}`
-      }));
+    function ensureIdsAndDefaults(items) {
+      return items.map((it, idx) => {
+        const id = it.id || `${it.type === "TV Show" ? "tv" : "m"}_${idx}_${String(it.title).slice(0, 12)}`;
+        const tLow = String(it.title || "").trim().toLowerCase();
+        const status = (!it.manualStatus && it.type === "TV Show" && DEFAULT_WATCHING_TV.includes(tLow))
+          ? "Watching"
+          : it.status;
+        return { ...it, id, status };
+      });
     }
 
     function saveState() {
@@ -467,11 +477,11 @@
 
     async function init(forceReset = false) {
       try {
-        const res = await fetch("./catalog.json?t=" + Date.now());
+        const res = await fetch("/media/catalog.json?t=" + Date.now());
         if (!res.ok) throw new Error("Feed unavailable");
         const data = await res.json();
         catalogUpdatedAt = data.updated_at || "";
-        const freshItems = ensureIds(data.items || []);
+        const freshItems = ensureIdsAndDefaults(data.items || []);
 
         if (!forceReset) {
           const cachedRaw = localStorage.getItem(STORAGE_KEY);
@@ -533,6 +543,7 @@
 
     function updateCounts() {
       const total = allItems.length;
+      const watching = allItems.filter(i => i.status === "Watching").length;
       const movies = allItems.filter(i => i.type === "Movie").length;
       const tv = allItems.filter(i => i.type === "TV Show").length;
       const toWatch = allItems.filter(i => i.status === "To Watch").length;
@@ -542,6 +553,7 @@
       document.getElementById("sync-meta").textContent =
         `${total} titles (${movies} movies • ${tv} TV shows)${catalogUpdatedAt ? ` • Updated ${catalogUpdatedAt}` : ""}`;
       document.getElementById("c-all").textContent = total;
+      document.getElementById("c-watching").textContent = watching;
       document.getElementById("c-movies").textContent = movies;
       document.getElementById("c-tv").textContent = tv;
       document.getElementById("c-towatch").textContent = toWatch;
@@ -649,6 +661,7 @@
 
       let filtered = allItems.filter(item => {
         if (hideAnimation && (item.genres || []).includes("Animation")) return false;
+        if (activePreset === "watching" && item.status !== "Watching") return false;
         if (activePreset === "movies" && item.type !== "Movie") return false;
         if (activePreset === "tv" && item.type !== "TV Show") return false;
         if (activePreset === "towatch" && item.status !== "To Watch") return false;
@@ -723,7 +736,10 @@
       tags.push(`<span class="tag ${isMovie ? "type-movie" : "type-tv"}">${item.type}</span>`);
 
       let cardAccent = "";
-      if (item.status === "To Watch") {
+      if (item.status === "Watching") {
+        tags.push(`<span class="tag status-watching">Watching</span>`);
+        cardAccent = "accent-watching";
+      } else if (item.status === "To Watch") {
         tags.push(`<span class="tag status-towatch">To Watch</span>`);
         cardAccent = "accent-towatch";
       } else if (item.status === "Favorite") {
@@ -738,7 +754,7 @@
       });
 
       const statusOptions = isMovie
-        ? ["To Watch", "Watched", "Favorite", "Trash"]
+        ? ["To Watch", "Watching", "Watched", "Favorite", "Trash"]
         : ["Completed", "Watching", "To Watch"];
 
       return `
